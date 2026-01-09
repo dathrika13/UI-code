@@ -1,0 +1,51 @@
+.color-picker-container {
+  position: relative;
+  width: 100%;
+}
+
+.color-box {
+  width: 25px;
+  height: 25px;
+  /* border: 1px solid #0f0f0f; */
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.color-dropdown-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: .5px solid grey;
+}
+
+.color-dropdown {
+  position: absolute;
+  bottom: 40px; /* Moves dropdown above the icon */
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 colors per row */
+  gap: 5px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.color-option {
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: .5px solid grey;
+  transition: transform 0.2s;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+  border: 1px solid #000;
+}

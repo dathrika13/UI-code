@@ -1,0 +1,53 @@
+.shadow-sm {
+  box-shadow: 0 0.3rem 0.2rem rgba(0, 0, 0, 0.05) !important;
+}
+.supplierbtn {
+  background-color: #50cd89 !important;
+  color: #f4f5f8 !important;
+}
+.supplierbtn:hover {
+  color: #f4f5f8;
+  background-color: #327635 !important;
+}
+
+.cardbox {
+  border-radius: 2.475rem !important;
+  overflow: hidden; /* Ensures the border doesn't overflow */
+}
+
+.cardbox img{
+  width:6rem;
+  height:6rem;
+}
+.cardbox:hover {
+  border-color: rgb(65, 78, 194) !important;
+  color: #fff !important;
+}
+.right-border {
+  border-right: 3px solid #f4f4f4; /* Change width and color as needed */
+}
+
+.checks {
+  padding-left: 4px;
+  color: #50CD89;
+  background: #E5F8ED;
+  width: 60px;
+}
+
+.fatched{
+  background: #F0F6FF;
+  padding: 0.5rem;
+  padding-left: 1rem;
+}
+
+.arrow-line {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 5px solid white; /* Change the color if needed */
+}

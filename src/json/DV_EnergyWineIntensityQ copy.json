@@ -1,0 +1,76 @@
+[
+  {
+    "brand": "Argyle Winery",
+    "Year": "2024",
+    "Quarter": "Q1",
+    "energy_wine_ratio": 10.21
+  },
+  {
+    "brand": "Argyle Winery",
+    "Year": "2024",
+    "Quarter": "Q2",
+    "energy_wine_ratio": 5.07
+  },
+  {
+    "brand": "Argyle Winery",
+    "Year": "2024",
+    "Quarter": "Q3",
+    "energy_wine_ratio": 1.96
+  },
+  {
+    "brand": "Argyle Winery",
+    "Year": "2024",
+    "Quarter": "Q4",
+    "energy_wine_ratio": 9.97
+  },
+
+  {
+    "brand": "Macrostie Winery",
+    "Year": "2024",
+    "Quarter": "Q1",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Year": "2024",
+    "Quarter": "Q2",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Year": "2024",
+    "Quarter": "Q3",
+    "energy_wine_ratio": 2.04
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Year": "2024",
+    "Quarter": "Q4",
+    "energy_wine_ratio": 0
+  },
+
+  {
+    "brand": "Markham Winery",
+    "Year": "2024",
+    "Quarter": "Q1",
+    "energy_wine_ratio": 2.35
+  },
+  {
+    "brand": "Markham Winery",
+    "Year": "2024",
+    "Quarter": "Q2",
+    "energy_wine_ratio": 1.41
+  },
+  {
+    "brand": "Markham Winery",
+    "Year": "2024",
+    "Quarter": "Q3",
+    "energy_wine_ratio": 1.91
+  },
+  {
+    "brand": "Markham Winery",
+    "Year": "2024",
+    "Quarter": "Q4",
+    "energy_wine_ratio": 2.48
+  }
+]

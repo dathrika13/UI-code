@@ -1,0 +1,81 @@
+const data = [
+  {
+    id: 1,
+    bcc: ["Ravi@gmail.com"],
+    cc: ["mahesh@gmail.com"],
+    content: "Redwoods Esg platform",
+    notificationName: "Redwoods",
+    notificationType: "Redwoods",
+    subject: "ESG Platform",
+    to: ["kuber@gmail.com"],
+  },
+  {
+    id: 2,
+    bcc: ["Ravi@gmail.com"],
+    cc: ["mahesh@gmail.com"],
+    content: "Redwoods Esg platform",
+    notificationName: "Redwoods",
+    notificationType: "Redwoods",
+    subject: "ESG Platform",
+    to: ["kuber@gmail.com"],
+  },
+  {
+    id: 3,
+    bcc: ["Ravi@gmail.com"],
+    cc: ["mahesh@gmail.com"],
+    content: "Redwoods Esg platform",
+    notificationName: "Redwoods",
+    notificationType: "Redwoods",
+    subject: "ESG Platform",
+    to: ["kuber@gmail.com"],
+  },
+  {
+    id: 4,
+    bcc: ["Ravi@gmail.com"],
+    cc: ["mahesh@gmail.com"],
+    content: "Redwoods Esg platform",
+    notificationName: "Redwoods",
+    notificationType: "Redwoods",
+    subject: "ESG Platform",
+    to: ["kuber@gmail.com"],
+  },
+  {
+    id: 5,
+    bcc: ["Ravi@gmail.com"],
+    cc: ["mahesh@gmail.com"],
+    content: "Redwoods Esg platform",
+    notificationName: "Redwoods",
+    notificationType: "Redwoods",
+    subject: "ESG Platform",
+    to: ["kuber@gmail.com"],
+  },
+
+];
+export default data;
+
+export const uploadDataFile = [
+  {
+    id: 1,
+    description: "White Paper",
+    name: "White Paper",
+    type: "pdf",
+    uploadedTime: "01-01-2024",
+    uploadedBy: "Kullay",
+  },
+  {
+    id: 2,
+    description: "White Paper",
+    name: "White Paper",
+    uploadedTime: "01-01-2024",
+    type: "pdf",
+    uploadedBy: "Kullay",
+  },
+  {
+    id: 3,
+    description: "White Paper",
+    name: "White Paper",
+    uploadedTime: "01-01-2024",
+    type: "pdf",
+    uploadedBy: "Kullay",
+  },
+];

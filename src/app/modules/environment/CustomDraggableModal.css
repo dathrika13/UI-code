@@ -1,0 +1,347 @@
+/* CustomDraggableModal.css - Completely isolated custom modal */
+
+.custom-draggable-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1050;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  pointer-events: none; /* Disable backdrop interaction */
+}
+
+.custom-draggable-modal.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto; /* Enable pointer events when shown */
+}
+
+.custom-modal-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  max-width: 90vw;
+  max-height: 90vh;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 2px solid #6c757d;
+  overflow: hidden;
+  transition: none;
+  pointer-events: all; /* Ensure modal content is interactive */
+}
+
+.custom-draggable-modal:not(.show) .custom-modal-container {
+  transform: translate(-50%, -50%) scale(0.7);
+  transition: transform 0.3s ease;
+}
+
+.custom-draggable-modal.show .custom-modal-container {
+  transition: transform 0.3s ease;
+}
+
+.custom-draggable-modal.show:not(.is-dragging) .custom-modal-container {
+  transition: transform 0.2s ease;
+}
+
+.custom-draggable-modal.is-dragging .custom-modal-container {
+  transition: none;
+}
+
+.custom-modal-header {
+  background: linear-gradient(90deg, #6c757d 0%, #495057 100%);
+  color: white;
+  padding: 1rem 1.5rem;
+  cursor: grab;
+  user-select: none;
+  display: flex;
+  justify-content: between;
+  align-items: center;
+  border-radius: 6px 6px 0 0;
+  position: relative;
+}
+
+.custom-modal-header:hover {
+  background: linear-gradient(90deg, #5a6268 0%, #3d4043 100%);
+}
+
+.custom-modal-header.dragging {
+  cursor: grabbing;
+  background: linear-gradient(90deg, #495057 0%, #343a40 100%);
+}
+
+.custom-modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.custom-drag-indicator {
+  margin-right: 10px;
+  opacity: 0.7;
+  font-size: 0.9em;
+}
+
+.custom-modal-header:hover .custom-drag-indicator {
+  opacity: 1;
+}
+
+.custom-close-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: 1rem;
+  opacity: 0.8;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-close-button:hover {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.custom-close-button:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+  outline-offset: 2px;
+}
+
+.custom-modal-body {
+  padding: 1.5rem;
+  max-height: calc(90vh - 160px);
+  overflow-y: auto;
+}
+
+.custom-modal-footer {
+  padding: 1rem 1.5rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  border-radius: 0 0 6px 6px;
+}
+
+/* Dragging state */
+.custom-draggable-modal.is-dragging {
+  cursor: grabbing;
+}
+
+.custom-draggable-modal.is-dragging * {
+  user-select: none;
+  pointer-events: none;
+}
+
+.custom-draggable-modal.is-dragging .custom-modal-header {
+  pointer-events: all;
+}
+
+.custom-draggable-modal.is-dragging .custom-close-button {
+  pointer-events: all;
+}
+
+/* Form styling within custom modal */
+.custom-draggable-modal .form-group {
+  margin-bottom: 1rem;
+}
+
+.custom-draggable-modal .form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 0.5rem;
+  display: block;
+  font-size: 0.95rem;
+}
+
+.custom-draggable-modal .form-control {
+  width: 100%;
+  padding: 0.575rem 0.75rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.custom-draggable-modal .form-control:focus {
+  border-color: #6c757d;
+  box-shadow: 0 0 0 0.2rem rgba(108, 117, 125, 0.25);
+  outline: 0;
+}
+
+.custom-draggable-modal textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.custom-draggable-modal select.form-control {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%236c757d' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  padding-right: 2.25rem;
+  appearance: none;
+}
+
+.custom-draggable-modal select.form-control:focus {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23495057' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.custom-draggable-modal .text-danger {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.custom-draggable-modal .required {
+  color: #dc3545;
+}
+
+/* Button styling */
+.custom-draggable-modal .btn {
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  line-height: 1.5;
+  transition: all 0.15s ease-in-out;
+}
+
+.custom-draggable-modal .btn-primary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: white;
+}
+
+.custom-draggable-modal .btn-primary:hover:not(:disabled) {
+  background-color: #5a6268;
+  border-color: #545b62;
+}
+
+.custom-draggable-modal .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.custom-draggable-modal .btn-secondary {
+  background-color: #e9ecef;
+  border-color: #ced4da;
+  color: #495057;
+}
+
+.custom-draggable-modal .btn-secondary:hover:not(:disabled) {
+  background-color: #dae0e5;
+  border-color: #c3c8cd;
+  color: #495057;
+}
+
+.custom-draggable-modal .btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Row and column layout */
+.custom-draggable-modal .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -0.5rem;
+  margin-right: -0.5rem;
+}
+
+.custom-draggable-modal .col-md-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+/* Input group styling */
+.custom-draggable-modal .input-group {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+}
+
+.custom-draggable-modal .input-group-text {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  border-right: none;
+  padding: 0.575rem 0.75rem;
+  border-radius: 0.375rem 0 0 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 45px;
+  color: #6c757d;
+}
+
+.custom-draggable-modal .input-group .form-control {
+  border-radius: 0 0.375rem 0.375rem 0;
+  border-left: none;
+  flex: 1;
+}
+
+.custom-draggable-modal .input-group input[type="file"] {
+  padding: 0.575rem 0.75rem;
+  height: auto;
+  line-height: 1.5;
+}
+
+/* Small text */
+.custom-draggable-modal .text-muted {
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .custom-modal-container {
+    width: 95vw;
+    max-width: 95vw;
+    margin: 1rem;
+  }
+  
+  .custom-modal-body {
+    padding: 1rem;
+    max-height: calc(90vh - 140px);
+  }
+  
+  .custom-modal-footer {
+    padding: 0.75rem 1rem;
+    flex-direction: column;
+  }
+  
+  .custom-draggable-modal .col-md-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  
+  .custom-modal-header {
+    padding: 0.75rem 1rem;
+  }
+  
+  .custom-modal-title {
+    font-size: 1.1rem;
+  }
+}

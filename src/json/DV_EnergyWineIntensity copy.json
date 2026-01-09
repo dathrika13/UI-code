@@ -1,0 +1,218 @@
+[
+  {
+    "brand": "Argyle Winery",
+    "Month": "January",
+    "Year": "2024",
+    "energy_wine_ratio": 10.68
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "February",
+    "Year": "2024",
+    "energy_wine_ratio": 16.14
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "March",
+    "Year": "2024",
+    "energy_wine_ratio": 7.11
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "April",
+    "Year": "2024",
+    "energy_wine_ratio": 17.59
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "May",
+    "Year": "2024",
+    "energy_wine_ratio": 5.79
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "June",
+    "Year": "2024",
+    "energy_wine_ratio": 3.16
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "July",
+    "Year": "2024",
+    "energy_wine_ratio": 1.79
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "August",
+    "Year": "2024",
+    "energy_wine_ratio": 1.08
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "September",
+    "Year": "2024",
+    "energy_wine_ratio": 20.19
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "October",
+    "Year": "2024",
+    "energy_wine_ratio": 7.29
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "November",
+    "Year": "2024",
+    "energy_wine_ratio": 12.24
+  },
+  {
+    "brand": "Argyle Winery",
+    "Month": "December",
+    "Year": "2024",
+    "energy_wine_ratio": 14.09
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "January",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "February",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "March",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "April",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "May",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "June",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "July",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "August",
+    "Year": "2024",
+    "energy_wine_ratio": 2.04
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "September",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "October",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "November",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Macrostie Winery",
+    "Month": "December",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "January",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "February",
+    "Year": "2024",
+    "energy_wine_ratio": 1.86
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "March",
+    "Year": "2024",
+    "energy_wine_ratio": 3.16
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "April",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "May",
+    "Year": "2024",
+    "energy_wine_ratio": 5.36
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "June",
+    "Year": "2024",
+    "energy_wine_ratio": 0.82
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "July",
+    "Year": "2024",
+    "energy_wine_ratio": 20.5
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "August",
+    "Year": "2024",
+    "energy_wine_ratio": 1.08
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "September",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "October",
+    "Year": "2024",
+    "energy_wine_ratio": 3.92
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "November",
+    "Year": "2024",
+    "energy_wine_ratio": 1.63
+  },
+  {
+    "brand": "Markham Winery",
+    "Month": "December",
+    "Year": "2024",
+    "energy_wine_ratio": 0
+  }
+]

@@ -1,0 +1,1901 @@
+[
+  {
+    "name": "Root",
+    "value": 0,
+    "children": [
+      {
+        "name": "Supplier360",
+        "nodeSize": 50,
+        "value": 37,
+        "label": "Supplier 360",
+        "x": 400,
+        "y": 200,
+        "nodeSettings": {
+          "fill": "#C3F09E"
+        },
+        "children": [
+          {
+            "name": "Scope 3",
+            "label": "Scope 3",
+            "nodeSize": 65,
+            "x": 545,
+            "y": 148,
+            "value": "270,791,225",
+            "nodeSettings": {
+              "fill": "#94B7EE"
+            },
+            "children": [
+              {
+                "name": "Top 5 Suppliers",
+                "label": "Top 5 Suppliers",
+                "nodeSize": 30,
+                "x": 685,
+                "y": 135,
+                "value": "",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                },
+                "children": [
+                  {
+                    "name": "MIDDLE EAST GLASS MANUFACTURING CO SAE (GROUP)",
+                    "label": "MIDDLE EAST GLASS MANUFACTURING",
+                    "nodeSize": 35,
+                    "x": 720,
+                    "y": 40,
+                    "value": "25773.098",
+                    "nodeSettings": {
+                      "fill": "#94B7EE"
+                    }
+                  },
+                  {
+                    "name": "GUALA DISPENSING SPA (GROUP)",
+                    "label": "GUALA DISPENSING SPA (GROUP)",
+                    "nodeSize": 35,
+                    "x": 800,
+                    "y": 90,
+                    "value": "110,527",
+                    "nodeSettings": {
+                      "fill": "#94B7EE"
+                    }
+                  },
+                  {
+                    "name": "AXIUM PACKAGING LLC",
+                    "label": "AXIUM PACKAGING LLC",
+                    "nodeSize": 35,
+                    "x": 800,
+                    "y": 170,
+                    "value": "98667.21",
+                    "nodeSettings": {
+                      "fill": "#94B7EE"
+                    }
+                  },
+                  {
+                    "name": "EVIOSYS",
+                    "label": "EVIOSYS",
+                    "nodeSize": 35,
+                    "x": 745,
+                    "y": 225,
+                    "value": "1,523,111",
+                    "nodeSettings": {
+                      "fill": "#94B7EE"
+                    }
+                  },
+                  {
+                    "name": "Sisecam Glass Packaging",
+                    "label": "Sisecam Glass Packaging",
+                    "nodeSize": 35,
+                    "x": 670,
+                    "y": 210,
+                    "value": "3621714",
+                    "nodeSettings": {
+                      "fill": "#94B7EE"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Total Emissions",
+            "label": "Total Emissions",
+            "nodeSize": 30,
+            "x": 685,
+            "y": 135,
+            "value": "",
+            "nodeSettings": {
+              "fill": "#94B7EE"
+            },
+            "children": [
+              {
+                "name": "MIDDLE EAST GLASS MANUFACTURING",
+                "label": "MIDDLE EAST GLASS MANUFACTURING",
+                "nodeSize": 35,
+                "value": "64,309.098",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "GUALA DISPENSING SPA (GROUP)",
+                "label": "GUALA DISPENSING SPA (GROUP)",
+                "nodeSize": 35,
+                "value": "167,528",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "AXIUM PACKAGING",
+                "label": "AXIUM PACKAGING",
+                "nodeSize": 35,
+                "value": "173,539.5",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "EVIOSYS",
+                "label": "EVIOSYS",
+                "nodeSize": 35,
+                "value": "1,697,029",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "TAIWAN GLASS",
+                "label": "TAIWAN GLASS",
+                "nodeSize": 35,
+                "value": "608,980.4",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "ALTIUM PACKAGING",
+                "label": "ALTIUM PACKAGING",
+                "nodeSize": 35,
+                "value": "170,716",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "CKS PACKAGING",
+                "label": "CKS PACKAGING ",
+                "nodeSize": 35,
+                "x": 745,
+                "y": 225,
+                "value": "29,094",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "Tarsons Products",
+                "label": "Tarsons Products",
+                "nodeSize": 35,
+                "x": 745,
+                "y": 225,
+                "value": "16,941.38",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "Spectra Packaging Solutions",
+                "label": "Spectra Packaging Solutions",
+                "nodeSize": 35,
+                "x": 745,
+                "y": 225,
+                "value": "1,779",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "Sisecam Glass Packaging",
+                "label": "Sisecam Glass Packaging",
+                "nodeSize": 35,
+                "x": 670,
+                "y": 210,
+                "value": "11,393,928",
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Reporting",
+            "label": "Reporting",
+            "nodeSize": 35,
+            "x": 627,
+            "y": 276,
+            "value": 2,
+            "nodeSettings": {
+              "fill": "#C3F09E"
+            },
+            "children": [
+              {
+                "name": "Sustainability Report",
+                "label": "Sustainability Report",
+                "nodeSize": 35,
+                "x": 657,
+                "y": 376,
+                "value": 0,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "Name": "Auxiliar Conservera",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "VIVA HEALTHCARE PACKAGIN",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam Glass",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "GUALA DISPENSING SPA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Spectra Packaging Solutions Ltd",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Annual Report",
+                "nodeSize": 25,
+                "x": 787,
+                "y": 316,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "Name": "Abbey Labels Limited",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "AXIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Tarsons Products",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "PRECISION CONCEPTS GROUP",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "PRETIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "VIVA HEALTHCARE PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "BG Container Glass Public company",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam Glass Packaging",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Supplier Code of Conduct",
+                "nodeSize": 25,
+                "x": 787,
+                "y": 316,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "Name": "Auxiliar Conservera SA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Tarsons Products Ltd",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "MIDDLE EAST GLASS MANUFACTURING CO SAE",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "ALPLA INC",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "ALTIUM PACKAGING LP",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "ZACROS AMERICA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "other Reports",
+                "nodeSize": 25,
+                "x": 787,
+                "y": 316,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "Name": "Auxiliar Conservera",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "SAN MIGUEL YAMAMURA PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "ZHEJIANG Z&Z INDUSTRIAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "VIVA HEALTHCARE PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "MAJAN GLASS COMPANY SAOG",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "Name": "TECNOCAP SPA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Targets",
+            "nodeSize": 35,
+            "x": 500,
+            "y": 275,
+            "value": 3,
+            "nodeSettings": {
+              "fill": "#F9DBAE"
+            },
+            "children": [
+              {
+                "name": "Target Year",
+                "nodeSize": 30,
+                "x": 500,
+                "y": 400,
+                "nodeSettings": {
+                  "fill": "#F9DBAE"
+                },
+                "children": [
+                  {
+                    "name": "2025",
+                    "nodeSize": 30,
+                    "x": 500,
+                    "y": 400,
+                    "nodeSettings": {
+                      "fill": "#F9DBAE"
+                    },
+                    "children": [
+                      {
+                        "name": "MAJAN GLASS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "BG Container Glass",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "Spectra Packaging",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "CKS PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "CLOSURE SYSTEMS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "PRETIUM PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "POLY-TAINER",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "AIRLITE PLASTICS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2025"
+                      },
+                      {
+                        "name": "Abbey Labels",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2028"
+                      }
+                    ],
+                    "company1": "MAJAN GLASS",
+                    "company2": "BG Container Glass",
+                    "company3": "Spectra Packaging",
+                    "company4": "CKS PACKAGING",
+                    "company5": "CLOSURE SYSTEMS",
+                    "company6": "PRETIUM PACKAGING",
+                    "company7": "POLY-TAINER",
+                    "company8": "AIRLITE PLASTICS",
+                    "company9": "Abbey Labels"
+                  },
+                  {
+                    "name": "2030",
+                    "nodeSize": 30,
+                    "x": 560,
+                    "y": 425,
+                    "nodeSettings": {
+                      "fill": "#F9DBAE"
+                    },
+                    "children": [
+                      {
+                        "name": "ALPLA",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "ALTIUM PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "EVIOSYS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "ROY + LECLAIR EMBALLAGE",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "VIVA HEALTHCARE PACKAGING (USA)",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "ZACROS AMERICA",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "PLASTIREY SA DE CV",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2032"
+                      },
+                      {
+                        "name": "Nokia Corporation",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2030"
+                      },
+                      {
+                        "name": "TECNOCAP SPA",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2039"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2050",
+                    "nodeSize": 30,
+                    "x": 620,
+                    "y": 400,
+                    "nodeSettings": {
+                      "fill": "#F9DBAE"
+                    },
+                    "children": [
+                      {
+                        "name": "EASY PLASTIC CONTAINERS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2040"
+                      },
+                      {
+                        "name": "MIDDLE EAST GLASS MANUFACTURING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2040"
+                      },
+                      {
+                        "name": "Multi-Color Corporation",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2050"
+                      },
+                      {
+                        "name": "Pano Cap Europe GmbH",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2050"
+                      },
+                      {
+                        "name": "SAN MIGUEL YAMAMURA PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2050"
+                      },
+                      {
+                        "name": "TAIWAN GLASS IND",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2050"
+                      },
+                      {
+                        "name": "CHUNJING GLASS PRODUCTS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2060"
+                      },
+                      {
+                        "name": "Guangdong Huaxing Glass",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "Target Year": "2060"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "SBti Targets",
+                "nodeSize": 30,
+                "x": 560,
+                "y": 425,
+                "nodeSettings": {
+                  "fill": "#F9DBAE"
+                },
+                "children": [
+                  {
+                    "name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  },
+                  {
+                    "name": "CLOSURE SYSTEMS INTERNATIONAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "SAN MIGUEL YAMAMURA PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "ALTIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  },
+                  {
+                    "name": "PRETIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "Abbey Labels Limited",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2028"
+                  },
+                  {
+                    "name": "AIRLITE PLASTICS CO",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "BG Container",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "CHUNJING GLASS PRODUCTS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2060"
+                  },
+                  {
+                    "name": "CKS PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "EASY PLASTIC CONTAINERS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  },
+                  {
+                    "name": "Guangdong Huaxing Glass",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2060"
+                  },
+                  {
+                    "name": "MAJAN GLASS COMPANY SAOG",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "MIDDLE EAST GLASS MANUFACTURING CO SAE",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "Multi-Color Corporation",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "Pano Cap Europe",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "PLASTIREY SA DE CV",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2032"
+                  },
+                  {
+                    "name": "POLY-TAINER",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "ROY + LECLAIR EMBALLAGE",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  },
+                  {
+                    "name": "Spectra Packaging Solutions",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2025"
+                  },
+                  {
+                    "name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2039"
+                  },
+                  {
+                    "name": "ZACROS AMERICA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  },
+                  {
+                    "name": "VIVA HEALTHCARE PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2030"
+                  }
+                ]
+              },
+              {
+                "name": "Net Zero Targets",
+                "nodeSize": 30,
+                "x": 560,
+                "y": 425,
+                "nodeSettings": {
+                  "fill": "#F9DBAE"
+                },
+                "children": [
+                  {
+                    "name": "MAJAN GLASS COMPANY SAOG",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "SAN MIGUEL YAMAMURA PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "AIRLITE PLASTICS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2040"
+                  },
+                  {
+                    "name": "ALTIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "EASY PLASTIC CONTAINERS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "Multi-Color Corporation",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "Guangdong Huaxing",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2060"
+                  },
+                  {
+                    "name": "Pano Cap Europe",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "TECNOCAP SPA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2039"
+                  },
+                  {
+                    "name": "ZACROS AMERICA INC",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2050"
+                  },
+                  {
+                    "name": "ROY + LECLAIR EMBALLAGE",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "Target Year": "2045"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Compliance",
+            "nodeSize": 40,
+            "x": 250,
+            "y": 200,
+            "value": 6,
+            "nodeSettings": {
+              "fill": "#C3F09E"
+            },
+            "children": [
+              {
+                "name": "ISO Certified",
+                "nodeSize": 20,
+                "x": 150,
+                "y": 150,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "name": "Abbey Labels",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "AIRLITE PLASTICS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Auxiliar Conservera SA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "BG Container Glass",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "CKS PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "EVIOSYS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "GUALA DISPENSING SPA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Guangdong Huaxing Glass",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "MIDDLE EAST GLASS MANUFACTURING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Multi-Color Corporation",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "PRETIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "SAN MIGUEL YAMAMURA PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "SILGAN CLOSURES",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Spectra Packaging",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Sisecam Glass Packaging",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "VIVA HEALTHCARE PACKAGING (USA)",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ZACROS AMERICA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ZHEJIANG Z&Z INDUSTRIAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Ecovadis",
+                "nodeSize": 20,
+                "x": 150,
+                "y": 200,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "name": "Platinum",
+                    "nodeSize": 40,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "children": [
+                      {
+                        "name": "EVIOSYS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Bronze",
+                    "nodeSize": 40,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "children": [
+                      {
+                        "name": "SILGAN CLOSURES GMBH",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "63/100"
+                      },
+                      {
+                        "name": "Turkiye Sise ve Cam Fabrikalari AS Sisecam",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "63/100"
+                      },
+                      {
+                        "name": "EASY PLASTIC CONTAINERS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "51/100"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Committed",
+                    "nodeSize": 40,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "children": [
+                      {
+                        "name": "ALTIUM PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "47/100"
+                      },
+                      {
+                        "name": "GUALA DISPENSING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "47/100"
+                      },
+                      {
+                        "name": "ROY + LECLAIR EMBALLAGE",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "47/100"
+                      },
+                      {
+                        "name": "VIVA HEALTHCARE PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "49/100"
+                      },
+                      {
+                        "name": "AXIUM PACKAGING",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "50/100"
+                      },
+                      {
+                        "name": "ZACROS AMERICA",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "50/100"
+                      },
+                      {
+                        "name": "ERIE MOLDED PLASTICS",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "51/100"
+                      },
+                      {
+                        "name": "ZHEJIANG Z&Z INDUSTRIAL",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "53/100"
+                      },
+                      {
+                        "name": "Pano Cap Europe GmbH",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "53/100"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Fast Mover",
+                    "nodeSize": 40,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    },
+                    "children": [
+                      {
+                        "name": "CLOSURE SYSTEMS INTERNATIONAL",
+                        "nodeSize": 30,
+                        "nodeSettings": {
+                          "fill": "#C3F09E"
+                        },
+                        "value": "44/100"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CDP",
+                "nodeSize": 20,
+                "x": 150,
+                "y": 250,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "name": "SAN MIGUEL YAMAMURA PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "MIDDLE EAST GLASS MANUFACTURING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "AIRLITE PLASTICS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "CLOSURE SYSTEMS INTERNATIONAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "PRETIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALTIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "GUALA DISPENSING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "TECNOCAP",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "SILGAN CLOSURES GMBH",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "VIVA HEALTHCARE PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "AXIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "PANO CAP EUROPE GMBH",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "TURKIYE SIŞE VE CAM FABRIKALARİ AS SISECAM",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Abbey Labels Limited",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ZHEJIANG Z&Z INDUSTRIAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "BRSR",
+                "nodeSize": 20,
+                "x": 150,
+                "y": 300,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "name": "Tarsons Products",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "GRI",
+                "nodeSize": 20,
+                "x": 150,
+                "y": 350,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": [
+                  {
+                    "name": "TAIWAN GLASS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "MIDDLE EAST GLASS MANUFACTURING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "AIRLITE PLASTICS",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALTIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "PRETIUM PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "CLOSURE SYSTEMS INTERNATIONAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "AXIUM PACKAGING LLC",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "CKS PACKAGING INC",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "GUALA DISPENSING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "SILGAN CLOSURES GMBH",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "TECNOCAP",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "VIVA HEALTHCARE PACKAGING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ZHEJIANG Z&Z INDUSTRIAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              },
+              {
+                "nodeSize": 20,
+                "x": 150,
+                "y": 100,
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "name": "CSRD",
+                "children": [
+                  {
+                    "name": "TECNOCAP",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "ALPLA",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Pano Cap Europe GmbH",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "GUALA DISPENSING",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "CLOSURE SYSTEMS INTERNATIONAL",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  },
+                  {
+                    "name": "Auxiliar Conservera",
+                    "nodeSize": 30,
+                    "nodeSettings": {
+                      "fill": "#C3F09E"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Project Tracking",
+            "label": "Project Tracking",
+            "nodeSize": 30,
+            "x": 300,
+            "y": 300,
+            "value": 3,
+            "average": "",
+            "nodeSettings": {
+              "fill": "#94B7EE"
+            },
+            "children": [
+              {
+                "name": "Innovatoin",
+                "nodeSize": 30,
+                "x": 200,
+                "y": 325,
+                "value": 9,
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "Collabaration",
+                "nodeSize": 35,
+                "x": 250,
+                "y": 400,
+                "value": 6,
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              },
+              {
+                "name": "Supply Chain",
+                "nodeSize": 30,
+                "x": 350,
+                "y": 400,
+                "value": 3,
+                "nodeSettings": {
+                  "fill": "#94B7EE"
+                }
+              }
+            ]
+          },
+          {
+            "name": "News Feed",
+            "label": "News Feed",
+            "nodeSize": 25,
+            "x": 450,
+            "y": 75,
+            "average": "",
+            "nodeSettings": {
+              "fill": "#F9DBAE"
+            },
+            "children": []
+          },
+          {
+            "name": "Engagements",
+            "label": "Engagements",
+            "nodeSize": 45,
+            "x": 350,
+            "y": 87,
+            "value": 30,
+            "average": "100",
+            "nodeSettings": {
+              "fill": "#94B7EE"
+            },
+            "children": [
+              {
+                "name": "Active",
+                "label": "Active",
+                "nodeSize": 30,
+                "x": 250,
+                "y": 100,
+                "value": 12,
+                "median": "0",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              },
+              {
+                "name": "No Response",
+                "label": "No Response",
+                "nodeSize": 20,
+                "x": 350,
+                "y": 10,
+                "value": 10,
+                "median": "35",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              },
+              {
+                "name": "Co Innovation",
+                "label": "Co Innovation",
+                "nodeSize": 20,
+                "x": 275,
+                "y": 40,
+                "value": 8,
+                "median": "15",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Risks",
+            "label": "Risks",
+            "nodeSize": 35,
+            "x": 425,
+            "y": 350,
+            "value": 4,
+            "average": "4",
+            "nodeSettings": {
+              "fill": "#C3F09E"
+            },
+            "children": [
+              {
+                "name": "Health",
+                "label": "Health",
+                "nodeSize": 30,
+                "x": 500,
+                "y": 450,
+                "value": 0,
+                "median": "0",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              },
+              {
+                "name": "Social",
+                "label": "Social",
+                "nodeSize": 25,
+                "x": 440,
+                "y": 475,
+                "value": 0,
+                "median": "",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              },
+              {
+                "name": "Finance",
+                "label": "Finance",
+                "nodeSize": 30,
+                "x": 380,
+                "y": 450,
+                "value": 0,
+                "median": "",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              },
+              {
+                "name": "Climate",
+                "label": "Climate",
+                "nodeSize": 25,
+                "x": 325,
+                "y": 400,
+                "value": 0,
+                "median": "",
+                "nodeSettings": {
+                  "fill": "#C3F09E"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

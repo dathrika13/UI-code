@@ -1,0 +1,3 @@
+Scope Type,Location,Approach,Year,Month,Category,Sub Category,Value,Units,Emission Factor,Mt CO2e
+Scope 2,Redwoods,Spend Based,2025,January,Electricity,Purchased Electricity,1000,Dollars,0.1,100
+Scope 1,Redwoods,Mass Based,2025,January,Purchased Gases,N2O,500,LB,0.5,250

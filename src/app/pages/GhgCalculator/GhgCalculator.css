@@ -1,0 +1,18 @@
+@import url('https://cdn.syncfusion.com/ej2/material.css');
+
+
+
+.custom-dark-light-button {
+    background-color: #343a40; /* dark background color */
+    border-color: #343a40; /* dark border color */
+    color: #5b5e61; /* light text color */
+}
+
+.custom-dark-light-button:hover {
+    background-color: #6d6e70; /* light background color on hover */
+    border-color: #6d6f70; /* light border color on hover */
+    color: #343a40; /* dark text color on hover */
+}
+.ag-header-cell-text{
+    font-size: 2px !important;
+  }

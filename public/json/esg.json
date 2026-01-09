@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Electricity",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Transport",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Water",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Gas",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Plastics",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Paper",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Clothing",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Travel",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "nextDue": "29/11/2023",
+    "status": "Good"
+  },
+  {
+    "title": "Donate",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Plant Tree",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Recycle",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  },
+  {
+    "title": "Profile",
+    "data": [
+      { "label": "2021", "value": 10 },
+      { "label": "2022", "value": 20 },
+      { "label": "2023", "value": 30 }
+    ],
+    "status": "Good",
+    "nextDue": "29/11/2023"
+  }
+]

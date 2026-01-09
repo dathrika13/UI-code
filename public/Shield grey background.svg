@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="43" viewBox="0 0 53 43">
+  <g id="Group_3600" data-name="Group 3600" transform="translate(-6669 -11373)">
+    <rect id="Rectangle_1300" data-name="Rectangle 1300" width="53" height="43" rx="5" transform="translate(6669 11373)" fill="#ebebeb"/>
+    <g id="shield-antivirus-svgrepo-com" transform="translate(6645.043 11381)">
+      <path id="Path_2737" data-name="Path 2737" d="M50.657,27.6a.9.9,0,0,1-.383-.085A19.147,19.147,0,0,1,38.957,10.5v-6a.9.9,0,0,1,1.027-.891A11.883,11.883,0,0,0,50.021.265a.9.9,0,0,1,1.273,0A11.89,11.89,0,0,0,61.33,3.61a.9.9,0,0,1,1.027.891v6A19.147,19.147,0,0,1,51.04,27.516.9.9,0,0,1,50.657,27.6Z" transform="translate(0 -0.001)" fill="#b6c4cc"/>
+      <path id="Path_2738" data-name="Path 2738" d="M256.383,27.515A19.147,19.147,0,0,0,267.7,10.5v-6a.9.9,0,0,0-1.027-.891A11.889,11.889,0,0,1,256.636.264.9.9,0,0,0,256,0V27.6A.9.9,0,0,0,256.383,27.515Z" transform="translate(-205.343)" fill="#b7c4cc"/>
+      <path id="Path_2739" data-name="Path 2739" d="M264.1,91.764V89.395a.9.9,0,0,0-.8-.895,15.362,15.362,0,0,1-6.8-2.456.9.9,0,0,0-.5-.15v9.17h7.684A13.688,13.688,0,0,0,264.1,91.764Z" transform="translate(-205.344 -81.264)" fill="#fff"/>
+      <path id="Path_2740" data-name="Path 2740" d="M256.467,265.59a15.835,15.835,0,0,0,7.217-9.59H256v9.721A.9.9,0,0,0,256.467,265.59Z" transform="translate(-205.343 -242.2)" fill="#e4e7ef"/>
+      <path id="Path_2741" data-name="Path 2741" d="M113.84,85.894a.9.9,0,0,0-.5.15,15.362,15.362,0,0,1-6.8,2.456.9.9,0,0,0-.8.895v2.369a13.687,13.687,0,0,0,.416,3.3h7.684Z" transform="translate(-63.183 -81.264)" fill="#e4e7ef"/>
+      <path id="Path_2742" data-name="Path 2742" d="M120.676,265.59a.9.9,0,0,0,.467.131V256h-7.684A15.836,15.836,0,0,0,120.676,265.59Z" transform="translate(-70.486 -242.2)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+
+node_modules
+.angular
+.vscode
+package-lock.json
+.DS_Store
+dist
+dist
+build
+*.log
+*.lock
+.env.local
+# Keep Package versions synced across development 
+!yarn.lock
+
+
+.wireit
+
+creds.json
+*.keystore
+resources/ios/**/*
+resources/android/**/*
+# Ignore all .mjs files
+*.mjs

@@ -1,0 +1,313 @@
+.linkPointer {
+    cursor: pointer;
+    // background-color: #f1faff;
+    // color: #3e97ff;
+    width: 100px;
+    padding: 10px;
+    /* Added padding to improve the look */
+    border-radius: 5px;
+    /* Optional for smoother edges */
+    // transition: background-color 0.3s ease, color 0.3s ease, width 0.3s ease;
+}
+
+// .linkPointer:hover {
+//     // background-color: #3e97ff;
+//     // color: #3e97ff;
+//     width: 150px;
+//     /* Width change with smooth animation *
+// }
+
+/*page1 movement*/
+
+@-webkit-keyframes page1Movement {
+    0% {
+        top: 0;
+    }
+
+    40% {
+        top: -12px;
+    }
+
+    60% {
+        top: -12px;
+        // left: 15px;
+    }
+
+    61% {
+        top: -12px;
+        // left: 15px;
+        z-index: 3;
+    }
+
+    80% {
+        top: -12px;
+        // left: -80px;
+    }
+
+    100% {
+        top: 0x;
+        // left: -80px;
+    }
+}
+
+// @keyframes page1Movement {
+//     0% {
+//         top: 0;
+//     }
+
+//     40% {
+//         top: -10px;
+//     }
+
+//     60% {
+//         top: -120px;
+//         left: 5px;
+//     }
+
+//     61% {
+//         top: -120px;
+//         left: 15px;
+//         z-index: 3;
+//     }
+
+//     80% {
+//         top: -120px;
+//         left: -80px;
+//     }
+
+//     100% {
+//         top: -120px;
+//         left: -80px;
+//     }
+// }
+
+/*page2 movement*/
+
+// @-webkit-keyframes page2Movement {
+//     0% {
+//         top: 0;
+//     }
+
+//     40% {
+//         top: -120px;
+//     }
+
+//     61% {
+//         top: -120px;
+//         z-index: 2;
+//     }
+
+//     70% {
+//         top: -120px;
+//         left: 15px;
+//     }
+
+//     100% {
+//         top: -120px;
+//     }
+// }
+
+// @keyframes page2Movement {
+//     0% {
+//         top: 0;
+//     }
+
+//     40% {
+//         top: -120px;
+//     }
+
+//     61% {
+//         top: -120px;
+//         z-index: 2;
+//     }
+
+//     70% {
+//         top: -120px;
+//         left: 15px;
+//     }
+
+//     100% {
+//         top: -120px;
+//     }
+// }
+
+// /*page3 movement*/
+
+// @-webkit-keyframes page3Movement {
+//     0% {
+//         top: 0;
+//     }
+
+//     40% {
+//         top: -120px;
+//     }
+
+//     60% {
+//         top: -120px;
+//         left: 15px;
+//     }
+
+//     61% {
+//         top: -120px;
+//         left: 15px;
+//         z-index: 1;
+//     }
+
+//     80% {
+//         top: -120px;
+//         left: 110px;
+//     }
+
+//     100% {
+//         top: -120px;
+//         left: 110px;
+//     }
+// }
+
+// @keyframes page3Movement {
+//     0% {
+//         top: 0;
+//     }
+
+//     40% {
+//         top: -120px;
+//     }
+
+//     60% {
+//         top: -120px;
+//         left: 15px;
+//     }
+
+//     61% {
+//         top: -120px;
+//         left: 15px;
+//         z-index: 1;
+//     }
+
+//     80% {
+//         top: -120px;
+//         left: 110px;
+//     }
+
+//     100% {
+//         top: -120px;
+//         left: 110px;
+//     }
+// }
+
+
+
+.background {
+    width: 20px;
+    height: 20px;
+    padding-top: 5px;
+    margin: 0 auto;
+    margin-top: 5%;
+    //  background: -webkit-radial-gradient(#D64541, #E74C3C);
+    //  background: radial-gradient(#D64541, #E74C3C);
+    // box-shadow: 0 0 3px 2px rgba(0, 0, 0, 0.4);
+    position: relative;
+    border-radius: 10px;
+
+}
+
+.file {
+    width: 28x;
+    height: 28px;
+    background: #ffc107;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    border-radius: 6px;
+}
+
+.file::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 27px;
+    background: #ffc107;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    border-radius: 6px;
+    z-index: 5;
+    box-shadow: 2px -1px 1px rgba(0, 0, 0, 0.5);
+}
+
+.file::after {
+    content: "";
+    position: absolute;
+    width: 21px;
+    height: 20px;
+    background: #ffc107;
+    position: absolute;
+    top: -5px;
+    left: 0;
+    z-index: 1;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+.page {
+    width: 25px;
+    height: 20px;
+     background: white;
+    border: 2px solid #78829d;
+    position: absolute;
+    z-index: 2;
+    left: 0px;
+    top: 0px;
+    border-radius: 5px;
+    // box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+    font-family: helvetica;
+    text-align: center;
+    color: #913D88;
+}
+
+.page1 {
+    z-index: 3;
+}
+
+
+
+.linkPointer:hover .page1{
+    -webkit-animation: page1Movement 1.5s linear infinite alternate;
+    animation: page1Movement 1.5s linear infinite alternate;
+}
+
+.file:hover .page1 {
+    -webkit-animation: page1Movement 1.5s linear infinite alternate;
+    animation: page1Movement 1.5s linear infinite alternate;
+}
+
+.file:hover .page2 {
+    -webkit-animation: page2Movement 1.5s linear infinite alternate;
+    animation: page2Movement 1.5s linear infinite alternate;
+}
+
+.file:hover .page3 {
+    -webkit-animation: page3Movement 1.5s linear infinite alternate;
+    animation: page3Movement 1.5s linear infinite alternate;
+}
+
+.filelogo{
+    
+    // background: #D2D7D3;
+    position: absolute;
+    z-index: 2;
+    // left: 0px;
+    border-radius: 5px;
+    // box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+    font-family: helvetica;
+    text-align: center;
+    // color: #913D88;
+}
+
+.shareFolder{
+    color: #b45f5f;
+    margin-top: 8px;
+    margin-left: 6px;
+    position: absolute;
+    z-index: 6;
+}

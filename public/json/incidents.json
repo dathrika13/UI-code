@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "location": "India",
+    "type": "Fatal",
+    "severity": "Medium",
+    "happenedDate": "22-10-2022",
+    "description": "A worker died due to equipment malfunction",
+    "status": "Inspection",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 2,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 3,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 4,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 5,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 6,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 7,
+    "location": "India",
+    "type": "Fatal",
+    "severity": "High",
+    "happenedDate": "22-10-2022",
+    "description": "A worker died due to equipment malfunction",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 8,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  },
+  {
+    "id": 9,
+    "location": "India",
+    "type": "Environmental",
+    "severity": "Low",
+    "happenedDate": "22-10-2022",
+    "description": "A random incident due to environment",
+    "status": "Verification",
+    "dueDate": "22-06-2023",
+    "reportedby":"Person Name"
+  }
+]

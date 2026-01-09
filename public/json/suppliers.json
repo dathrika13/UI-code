@@ -1,0 +1,62 @@
+[
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/2d65/18c3/871535c16e44f2e0641342dee351fc89?Expires=1700438400&Signature=UAYfI90sW9nlyrZMOJAcFRkbQvYBe6SOFwsqCtBPbFkCpYiE2Bjo78kaWkyRx60cSC5jO96jFw607ke-evcijbuTitxHSfL6yKX0rgjsRiFQvrxGPoEYMKwzW~RkDVvn4hTUKj4PrKyhHwaOSPdchiBQreN7A1nqDbszicwwHgr20TqB9loGwadKljyTvoMzQlOtL6CGbddLYF59LUPMVIGwN6LWDgP-cgLJEHi8SqbMSvEo4hGzapRSMoBmE0PKjFOvDes4t3t~SnEFzQ4mREH5z0YhAxiWmWZxReotULRKwxKvnduxDrfFJaN1lI5zTvXF2o26naNckwbub0CJ-w__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "Chevron Corporation",
+    "subTitle": "Chevron Corporation Vendor 1",
+    "dueDate": "19-08-2023",
+    "progress": "Yet to Start",
+    "key": "1",
+    "lastCompleted": "10/11/22"
+  },
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/797c/f569/efd6b0757e62e4c7198db564ac75e025?Expires=1700438400&Signature=nS6pBtvZj4YjCV2HnmNHxoIZ2j6082qCBgUIwtQe-h9DEVx9Z0rCkTFul7pp3juudc-GQFdKwhLQVYs5VL0Bq-DZcIO9238jBapIhboRW1BCgOnZv5Uo4ODafmE5SKWVuRMJoMjsOIGaxTYJbHKT26R6huoBA3hl1Ld0dk1VtZYBrmqWx3Xx8hmhQ~ZvNrQ1xLu~sci7zU~YVn~-WICx2qUGmN0lZATzA40zJKmqQ8R9x~vqigD9oUcWOmD0SLWOXaSuxJhVSycFmd~tCdJjUXh1mh1S4KbzZiRKgJQT~ob0QaLr2eWvev~uz0CzVMc10V8OoejOkKHeN2I-9QNRYg__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "Total SA",
+    "subTitle": "Total SA Vendor 1",
+    "score": 25,
+    "dueDate": "19-08-2023",
+    "progress": "In Progress",
+    "color": "warning",
+    "key": "2",
+    "lastCompleted": "10/11/22"
+  },
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/fd4c/b935/10f8b84f396f7908ef3c5896d7252713?Expires=1700438400&Signature=Rcd~TQIpU33lCK5yF1vCz44l1AMJaj9mVn3GdZajLP19oEUyEFnquLmh2pGTS0xBo6dDpSPYuBiFE9kwHmvvftAUHUIrlTIaVKhvLW6Np1bvvvTEL7C-tpm9uQhlLFYlotJAeOm0AAk4EsvrbaxydMtZGanHJRMkyWPknnm5ehK8ZBXJIVBfoRXOcEg2My7q0Sbjf5Kps~VuI2OEEBT2YFQIwQekSkBnqZfT6otqMPkOW4NWg6NXUzbqTnYDhiSHqTlEuAdDwUpOWdVCtXlB6eoQV~nmcHaO6A7nniqfWLPoaqoxCZDDVPqdgzSn5RE4Q36gDB0Zbse5qmIvfiHmfg__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "Exxon Mobil",
+    "subTitle": "Exxon Corporation Vendor 1",
+    "score": 51,
+    "dueDate": "19-08-2023",
+    "progress": "Completed",
+    "color": "success",
+    "key": "3"
+  },
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/3fa9/fe6a/c864ab51d12e0c33abe59dc3dc3b93c6?Expires=1700438400&Signature=WCVmzuEetLiWvfgQqQxlx~zrOum4HbH0WRvsezWkUjVu4gsiFg0STwj0hu9egNBj3UrCrKNurroGz41KY-P7i5GxtL3z~z2GfQKWpFthLYEAyNffr4NnnYSW31hgORqCYtGB3S19JzbzXLNSkdgi9WeRioDKI~ViBw2MuJm2oolJ6EilLvOv~hIFKk159UI7kp2Yd1wFPN7G6YOaa57AMlXOlnaPeGsvmCkZIjoJ9RSVgIzkIvo2Y9WgftCVA73W0uosduipHGJHWEiHfMCIxk0XYcgXQF8yQz4N2eWFIP9EXo1L0UmrtlFI66gO~sL8gyyEcAQiPyeIcPyB6OHKuA__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "CITGO Corporation",
+    "subTitle": "CITGO Corporation Vendor 1",
+    "dueDate": "19-08-2023",
+    "progress": "Overdue",
+    "color": "danger",
+    "key": "4",
+    "lastCompleted": "10/11/22"
+  },
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/3fa9/fe6a/c864ab51d12e0c33abe59dc3dc3b93c6?Expires=1700438400&Signature=WCVmzuEetLiWvfgQqQxlx~zrOum4HbH0WRvsezWkUjVu4gsiFg0STwj0hu9egNBj3UrCrKNurroGz41KY-P7i5GxtL3z~z2GfQKWpFthLYEAyNffr4NnnYSW31hgORqCYtGB3S19JzbzXLNSkdgi9WeRioDKI~ViBw2MuJm2oolJ6EilLvOv~hIFKk159UI7kp2Yd1wFPN7G6YOaa57AMlXOlnaPeGsvmCkZIjoJ9RSVgIzkIvo2Y9WgftCVA73W0uosduipHGJHWEiHfMCIxk0XYcgXQF8yQz4N2eWFIP9EXo1L0UmrtlFI66gO~sL8gyyEcAQiPyeIcPyB6OHKuA__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "Reliance Corporation",
+    "subTitle": "Reliance Corporation Vendor 1",
+    "dueDate": "19-08-2023",
+    "progress": "In Progress",
+    "color": "warning",
+    "score": 35,
+    "key": "4",
+    "lastCompleted": "10/11/22"
+  },
+  {
+    "logo": "https://s3-alpha-sig.figma.com/img/3fa9/fe6a/c864ab51d12e0c33abe59dc3dc3b93c6?Expires=1700438400&Signature=WCVmzuEetLiWvfgQqQxlx~zrOum4HbH0WRvsezWkUjVu4gsiFg0STwj0hu9egNBj3UrCrKNurroGz41KY-P7i5GxtL3z~z2GfQKWpFthLYEAyNffr4NnnYSW31hgORqCYtGB3S19JzbzXLNSkdgi9WeRioDKI~ViBw2MuJm2oolJ6EilLvOv~hIFKk159UI7kp2Yd1wFPN7G6YOaa57AMlXOlnaPeGsvmCkZIjoJ9RSVgIzkIvo2Y9WgftCVA73W0uosduipHGJHWEiHfMCIxk0XYcgXQF8yQz4N2eWFIP9EXo1L0UmrtlFI66gO~sL8gyyEcAQiPyeIcPyB6OHKuA__&Key-Pair-Id=APKAQ4GOSFWCVNEHN3O4",
+    "title": "Shell Corporation",
+    "subTitle": "Shell Corporation Vendor 1",
+    "dueDate": "19-08-2023",
+    "progress": "Overdue",
+    "color": "danger",
+    "key": "4"
+  }
+]

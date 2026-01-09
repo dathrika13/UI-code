@@ -1,0 +1,58 @@
+[
+  {
+    "standards": "GSR",
+    "owner": "Evan You",
+    "frequency": "Annually",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "BRSR",
+    "owner": "Julain Mann",
+    "frequency": "Monthly",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "CDP",
+    "owner": "Randdol Rank",
+    "frequency": "Annually",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "TCFD",
+    "owner": "Sudheer Babu",
+    "frequency": "Every 5 Years",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "ISO",
+    "owner": "Evan You",
+    "frequency": "Annually",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "SASB",
+    "owner": "Chris Papad",
+    "frequency": "Annually",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "CFR",
+    "owner": "Evan You",
+    "frequency": "Monthly",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  },
+  {
+    "standards": "CFAT",
+    "owner": "Pritham Chingoo",
+    "frequency": "Every 2 Years",
+    "status": "Yet to Start",
+    "dueDate": "20/1/2025"
+  }
+]

@@ -1,0 +1,591 @@
+// .ag-header-cell-label {
+//   justify-content: center;
+// //}
+.Tabss {
+  display: flex;
+  margin-right: 20px;
+}
+
+.Tabss button {
+  background: #f0f6ff;
+  border: 0px solid black;
+  padding: 10px 35px;
+  font-size: 16px;
+  cursor: pointer;
+  outline: none;
+  border-radius: 3px;
+  font-size: 15px;
+  box-shadow: rgba(0, 0, 0, 0) 0px 5px 5px;
+
+  margin-right: 2px;
+}
+
+
+.rdg-header-row {
+  background-color: #f0f6ff;
+  color: rgb(0, 0, 0);
+  font-weight: 200;
+  font-size: 16px;
+  padding: 300px;
+  border: none;
+  padding: 10px;
+}
+
+.Tabss button.active {
+  border: 0px solid black;
+  border: 0px solid black;
+  background-color: #3e97ff;
+  color: white;
+  // box-shadow: #3e97ff;
+  padding: 10px 15px;
+}
+
+
+.TabContents {
+  margin-top: 10px;
+
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.pagination a {
+  display: inline-block;
+  padding: 10px;
+  margin: 0 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.pagination a.active {
+  color: white;
+}
+
+.pagination-previous,
+.pagination-next {
+  color: white;
+  margin: 0 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.datePickerStyle {
+  background-color: #f0f6ff;
+  padding: 1px 1px;
+  border: none;
+  border-radius: 10px;
+  height: 50px;
+  width: 50px;
+  font-size: 15px;
+  text-align: center;
+  margin-right: 12px;
+  cursor: pointer;
+  margin-left: 2px;
+}
+.datePickerStyle :hover {
+  border: none;
+  cursor: pointer;
+  border: none;
+}
+.datePickerStyle :active {
+  border: none;
+  cursor: pointer;
+  border: none;
+}
+
+.ag-header-cell-text {
+  font-size: 14px !important;
+  font-family: "Inter";
+  font-weight: 550;
+}
+.ag-select-list {
+  font-size: 90% !important;
+  min-width: 20% !important ;
+}
+
+.ag-header-row {
+  // background-color: #e8e8eb;
+  background-color: #3d4a83;
+}
+.ag-header-cell-sortable .ag-header-cell-label {
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.deleteBtn:hover {
+  background-color: red;
+}
+.deleteBtn:hover {
+  background-color: red;
+}
+.ag-cell-label-container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  // padding: 5px 0px;
+}
+.ag-header-cell {
+  padding-left: 15px !important;
+}
+
+.ag-header-group-text {
+  color: white;
+}
+.ag-icon::after {
+  background-color: #19286c;
+}
+.ag-header-cell-resize {
+  color: white !important;
+}
+.ag-ltr .ag-header-cell-resize {
+  right: 10px !important;
+}
+.react-datepicker-wrapper {
+  width: 70%;  
+}
+
+.react-datepicker__input-container {
+  position: relative;
+  display: inline-block;
+  width: 98%;
+  margin-left: 4px;
+}
+.ag-ltr .ag-header-cell-resize {
+  right: 10px !important;
+}
+.react-datepicker-wrapper {
+  width: 70%;
+
+}
+
+.react-datepicker__input-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.ag-root-wrapper-body {
+  text-shadow: #3e97ff;
+}
+
+//  .custom-select {
+//   appearance: none;
+//   -webkit-appearance: none; /* Safari and Chrome */
+//   -moz-appearance: none; /* Firefox */
+//   background-color: #F0F6FF;
+//   border: 1px solid #ccc;
+//   font-size: 14px;
+//   cursor: pointer;
+//   box-sizing: border-box;
+//   background-color: red;
+// }
+
+// .custom-select:focus {
+//   outline: none;
+//   border-color: #007bff;
+// }
+
+.form-card {
+  padding: 30px 70px;
+  border: 1px solid #efecec;
+  border-radius: 8px;
+  background-color: #ffffff;
+  width: 100%; /* Set a max width to limit form width on large screens */
+  margin: 1px;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.form-field {
+  // flex: 1 1 45%; /* Takes about 45% width, with space for margin */
+  margin-top: 20px;
+  display: flex;
+  align-items: center; /* Align items to center vertically */
+  
+}
+.form-fieldSub {
+  margin-top: 20px;
+  display: flex;
+  align-items: center; /* Align items to center vertically */
+}
+
+.form-fieldSub,
+label {
+  flex: 0 30%; /* Label takes up 40% of the width */
+  margin-right: 14px;
+  font-weight: bold;
+}
+.form-fieldSub {
+  margin-top: 20px;
+  display: flex;
+  align-items: center; /* Align items to center vertically */
+}
+
+
+.form-field,
+label {
+  flex: 0 30%; /* Label takes up 40% of the width */
+  margin-right: 14px;
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field select {
+  flex: 1; /* Input takes up the remaining width */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 50%;
+  background-color: #f5f2f2;
+}
+.form-field input:hover {
+  border: 1px solid #4ea1dc;
+  box-shadow: 0 0 10px rgba(78, 161, 220, 0.5); 
+  background-color: rgb(255, 255, 255);
+  // box-shadow: 2px 3px rgb(222, 222, 242);
+}
+.form-field select:hover {
+  border: 1px solid #4ea1dc;
+  // box-shadow: 2px 3px rgb(177, 176, 240);
+  box-shadow: 0 0 10px rgba(78, 161, 220, 0.5); 
+  background-color: white;
+}
+
+.form-field input:active {
+  border: 1px solid #4ea1dc;
+  box-shadow: 0 0 10px rgba(78, 161, 220, 0.5); 
+  // box-shadow: 2px 3px rgb(177, 176, 240);
+}
+
+.form-field select:active {
+  border: 1px solid #4ea1dc;
+  box-shadow: 4px 4px rgb(176, 199, 240);
+}
+
+.error-message {
+  color: red;
+  margin-top: 5px;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+.submit-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #0056b3;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .form-field {
+    flex: 1 1 100%; /* Takes full width on mobile */
+    margin-bottom: 15px; /* Adjust margin for mobile */
+    flex-direction: column; /* Stack label and input vertically */
+    align-items: flex-start; /* Align items to the start */
+  }
+
+  .form-field label {
+    flex: 1 1 auto; /* Label takes up full width */
+    margin-bottom: 5px; /* Space between label and input */
+  }
+
+  .form-field input,
+  .form-field select {
+    flex: 1 1 auto; /* Input takes full width on mobile */
+    width: 100%; /* Ensure full width */
+  }
+}
+
+/* Large Screen View */
+@media (min-width: 1200px) {
+  .form-card {
+    width: auto; /* Extend the width of the form on large screens */
+  }
+
+  .form-field {
+    flex: 1 1 30%; /* Adjust the width of form fields on large screens */
+  }
+}
+.first {
+  width: 100%;
+  padding: 10px 10px;
+  margin-top: -12px;
+
+}
+.second {
+  width: 100%;
+  padding: 0px 0px;
+  margin-left: 70px;
+}
+
+.ag-header-cell-text {
+  margin-left: 5px;
+}
+
+// .img1 {
+//   background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Source Id.svg");
+//   background-repeat: no-repeat;
+//   background-position: left;
+//   margin-left: 10px;
+// }
+.img2 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Source Label.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+  background-size: 17px;
+}
+.img3 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Location.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+  background-size: 17px;
+}
+
+.img4 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Year.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+}
+
+.img5 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Month.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+}
+
+.img6 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Approach.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+  background-size: 17px;
+}
+
+.img7 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Scope.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+  background-size: 15px;
+}
+
+.img8 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Category.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 18px;
+  background-size: 16px;
+}
+.img9 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Subcategory.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 17px;
+  background-size: 16.5px;
+}
+.img10 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/value.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 18px;
+  background-size: 16.5px;
+}
+
+.img11 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/unit.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 18px;
+  background-size: 15px;
+}
+.img12 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Emission Factors.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 18px;
+  background-size: 15px;
+}
+.img13 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/Mt of Co2e.svg");
+
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+  background-size: 15px;
+}
+.img14 {
+  background-image: url("../../../../app/pages/GhgCalculator//GHGTabsComponnet/allIcons/actions.svg");
+  background-repeat: no-repeat;
+  background-position: left;
+  margin-left: 15px;
+
+  background-size: 17px;
+}
+
+.btn1 {
+  color: green;
+  border: none;
+  margin: 1px;
+}
+.btn2 {
+  color: rgb(231, 52, 52);
+  border: none;
+  margin: 1px;
+}
+.bg_MT_Co2e {
+  background-color: #ffedef;
+  padding: 0 !important;
+  padding-right: 6px !important;
+  font-size: 12px;
+  font-weight: 500 !important;
+  border-radius: 100px;
+  margin-left: 9px;
+}
+.comeleft {
+  padding-right: 15px;
+}
+.ag-icon{
+  color: white !important;
+}
+// .ag-icon:hover{
+//   color: white !important;
+// }
+.ag-icon-menu {
+  color: rgb(255, 255, 255) !important;
+}
+.ag-icon:after {
+  left: 20px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: auto;
+}
+
+.form-group1 {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+
+}
+
+.form-label1 {
+  flex: 1;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.form-input1,
+.form-select1 {
+  flex: 2;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.form-button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-submit-btn {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+.form-cancel-btn {
+  padding: 10px 20px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.back-hover {
+  color: #3E97FF;
+  background-color: #DEEFFF;
+  border-radius: 30px;
+  padding:6px
+}
+
+.back-hover:hover {
+  background-color: #3699FF; /* Custom hover color */
+  color: white; /* Optional: Change text color */
+  border-radius: 30px;
+  padding:6px
+}
+.newrecord
+{
+  color: #3f97ff;
+  align-items: center;
+  margin-top: 8px;
+  font-weight: 500;
+  // font-size: 14px;
+}
+.ag-header-cell-resize::after
+{
+  background-color: white !important;
+  width: 1px !important;
+}
+.arrows
+{
+  color:#B6B6B6;
+}
+.col-7
+{
+  color:red($color: #B6B6B6);
+  font-weight: 600;
+  color:#B6B6B6;
+}
+.genericicon
+{
+  margin-top: 7px;
+  color:#B6B6B6;
+}
+.genericicon:hover
+{
+  color: #28a745 !important;
+}
+.generictext{
+  width:auto;
+  color:#B6B6B6;
+  font-weight: 600;
+}
+.generictext:hover{
+  width:auto;
+  color: rgb(27, 197, 189) !important;
+  background-color: rgba(80, 205, 137, 0.12);
+  border-radius: 27px;
+  cursor: pointer;
+  font-weight: 600;
+}

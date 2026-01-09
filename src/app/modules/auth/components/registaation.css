@@ -1,0 +1,53 @@
+.fontStyle {
+    font: normal normal normal 17px/27px Poppins;
+    color: "#D9D9D9" !important;
+    letter-spacing: 0px;
+    text-align: left;
+}
+
+.spamstyle {
+
+    font-size: 14px;
+    color: #D9D9D9 !important;
+    letter-spacing: 0px;
+    text-align: left;
+
+
+}
+
+.validation {
+    font-size: 11px;
+}
+
+.dropdown-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 150px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    margin: 0;
+    padding: 0rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    list-style: none;
+    color: black !important;
+}
+
+.optionhover:hover {
+    background-color: #0b5ed7 !important;
+    color: white !important;
+}
+
+.custom-placeholder::placeholder {
+      font-size: 12px; /* Placeholder font size */
+     color:  #333 !important; /* Placeholder color */
+      /* font-style: inherit; Optional style */
+      font-weight: 400;
+    }
+
+   
+     

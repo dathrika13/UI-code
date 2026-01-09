@@ -1,0 +1,28 @@
+export type SignUpData = {
+  id: string;
+  name: string;
+  uidType: string | null;
+  uidValue: string | null;
+  displayName: string | null;
+  pcFirstName: string;
+  pcLastName: string;
+  pcEmail: string;
+  pcMobilePhoneNumber: string;
+  pcBusinessPhoneNumber: string;
+  logo: string | null;
+  sector: string;
+  industry: string;
+  hqCountry: string;
+  defLang: string | null;
+  defCurrency: string | null;
+  esgScore: number | null;
+  badge: string | null;
+  hierarchyLevel: string | null;
+  category: string | null;
+  tier: string | null;
+  status: string;
+  type: string;
+  tenantAddresses: Array<any>;
+  tenantContacts: Array<any>;
+  tenantData: Array<any>;
+};

@@ -1,0 +1,49 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 0.1rem; /* Adjusts spacing between items */
+    list-style-type: none; /* Removes default list styling */
+    padding: 0;
+    margin: 0;
+  }
+  
+  .pagination li {
+    display: flex;
+    align-items: center;
+  }
+  
+  .page-link {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 12px;
+    /* border: 1px solid #ccc;  */
+    cursor: pointer;
+  }
+  
+  .page-link.active {
+    background-color: #007bff; /* Adjust to your active color */
+    color: white;
+    border-color: #007bff;
+  }
+  
+  button.page-link {
+    background: none;
+    border: none;
+    padding: 0.5rem;
+    cursor: pointer;
+  }
+  
+  button.page-link:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+  .selectPageSize{
+    background-color: #fafafe;
+    border-radius: 5px;
+  }
+  .selectPageSize:hover{
+    background-color: #8d968d;
+    border: 1px solid #5d5d60;
+  }

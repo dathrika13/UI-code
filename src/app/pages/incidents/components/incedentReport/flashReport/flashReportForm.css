@@ -1,0 +1,34 @@
+.custom-file-upload {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
+  .custom-file-upload input {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    /* width: 120%; */
+    opacity: 0;
+    cursor: pointer;
+  }
+  
+  .custom-file-upload span {
+    display: inline-block;
+    /* padding: 6px 12px; */
+    background-color: #007bff; /* Set your desired background color */
+    color: #fff; /* Set your desired text color */
+    border: 1px solid #007bff; /* Set your desired border color */
+    border-radius: 4px; /* Adjust the border-radius if needed */
+    cursor: pointer;
+  }
+  
+  /* Style the icon (adjust as needed) */
+  .custom-file-upload span::before {
+    content: '\1F4F1'; /* Unicode for a generic file icon */
+    font-family: 'Segoe UI', sans-serif; /* Adjust the font-family if needed */
+    margin-right: 8px; /* Adjust the margin between the icon and text */
+  }
+  

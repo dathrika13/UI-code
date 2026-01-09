@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "myapp-432900",
+  "private_key_id": "ccd5cc2f06af864394587909e93feb4ee4598b0b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDOjIU8Pod70z2y\nL2EmhyjjPgNBz73Y755zMP5S4FcR+rVA5HPcXpsUeiFNEA8C/qTW0JrcQ+jsaBYX\nP61K3+uPFoXmCd7szMTemTbbHWB9YIgL5baw6OmenphlzZm+Xg0wGaO9Uc5YSWat\nSHtf8JO0gZruhpOQuJoc4+AD5Nm/OIF5BoPfgcHTIm/Mj462DJgcfIOJLKmI1khX\nO58yDmkyQF4blAbQmteFA/iH0OCLudoQi/br5hpwB9MDXnlycJ4Ai5kwPGqNhr40\nAicPnQi4qMJc9lGyu85VJFrTReLK5uKK9sZZWbhCukAOYmLDEZWyKcUzxiFEaycw\nOO6ivA3pAgMBAAECggEAC99J3T+e3AA1YKOWivdj40PyPfsp52lGi0p6o9rfRlpJ\nxtQa0MTjVxb6CQruQfbPFMXi0NxabBRDiMyRMmeSi6P4yFMy7BuNCVp3K7sRi8Nb\nrotip+KLYyGsktVxi96uFWCz57LnEG4Pp9Atv0L9yndUp3c2zi++NADpJHAoD/Se\nCu39L8i/vzm9VWxHWZ3A2FyyFK1kfIgJ5ODuWviIHxf7HVzsB/1uYuAqF8xc9mjW\nodcM7wlUsP17U4X81jFRdCxGqi6Ju/lDURn4HmoTYj8kaiiHXrYQfwHKXYKiwMlF\nd7ih4BCMX5PgtSrWtuIYJV6u7A9bGocw6gUzBqFNjQKBgQDy/WFyoSj2FeKM/uyL\nBmB1Rs7odoZ9hI3Cmc0HI8m7lKbeRDSTAccq5c1bISO05zsdkhcNJyyqs0mq76IW\nj1Na9KRUubF5KGsPqW7NIMRdBZxWryxREpNWo1gIfZ3SiQu+FDDD5mm264fD7oDK\nCcguPL1IrMM3P4kbExVQRSy5NwKBgQDZm6awwfytBhFupqemqHY2q7YApUWGESjk\njD3rcpUz7WBDm0uDgyhTPEvR74OYmHrcHddVIxnR+8vuPnXjhUDCo6xbveKu5YzQ\nJ/LADHaNXjNQ4fwwHMO9JLJWDUfQ9YlwX8vzCwADgbjjNvM0tSd9pkwvrwUlSW7l\nOiZVdR6B3wKBgHDrv3V934M8+GN9tH+HHxxhI5Z0PlvmVdqxjs5am01I76MrHyOS\nF/Sfhqdq5yUSsC41zfCW2/MYDowZgMHrKVmDhzq4cPlVByvoGU3KhHaWPOkrzvR+\nJWqFzktj1QwaFBLpXyAq28Xd/uHW3JMHqLeUEoLLho0OQbELVURQYVBRAoGAWj9/\nhlctn+SgXi+n4CqFvG7CcMoaZ1u+herT004WKw8LmX5SdxxyIPMkztBy11qFubx2\njcyc7MVs8kXdRpsBHLgcx3+c/8Qb/khTGOsST9b9mVHf8WQ8mbkabS3c1wC+G2jf\ngNDTFKE8OJ+VhgqLckUB29TOYYRvBYp0U4TbPikCgYAP3rPjbo0Hna6iQ8jGDOiC\nLw66GkJS7XvQwvR3Wj2iM+UqhzZoqUk0NxgXYr5kCw5+gn7NZvfQKNT0Hz5WxnUM\nA2xEQzMeHeSO77F6SXiz/DTR9YbuoajNSMoPPSfRh4Hl2QglI2baDH5R+gFMWTTk\nNoKXHnqrDlLRY6q34Dq6iw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "fastlane-supply-rw@myapp-432900.iam.gserviceaccount.com",
+  "client_id": "109241423940815234362",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/fastlane-supply-rw%40myapp-432900.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

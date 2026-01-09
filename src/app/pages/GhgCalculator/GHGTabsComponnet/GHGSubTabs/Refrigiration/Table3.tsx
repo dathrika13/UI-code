@@ -1,0 +1,888 @@
+import React, {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
+import "react-data-grid/lib/styles.css";
+import { textEditor } from "react-data-grid";
+import "../../GHGTabsComponnet.scss";
+
+import { FormattedMessage, useIntl } from "react-intl";
+import toast from "react-hot-toast";
+import {
+  AcData,
+  deleteWasteRow,
+  useCreateAcDataRow3,
+  useCreateAc1DataCalculator3,
+} from "../../../api";
+import { useMutation, useQuery } from "@tanstack/react-query";
+import dayjs from "dayjs";
+import { useAuth } from "@/app/modules/auth";
+import { GHGHeader } from "../../../components/GhgHeader";
+import { useGetCalculatorTypes } from "@/app/api/lookup/api";
+import { EditGridActions } from "@/app/components/EditableGrid/Renderers/EditGridActions";
+import { CustomCellRendererProps } from "ag-grid-react";
+import {
+  EditableGrid,
+  GridRefValue,
+  RowChange,
+} from "@/app/components/EditableGrid";
+import { Loader } from "@/app/components/Loader";
+import { produce } from "immer";
+import { RowClassRules } from "ag-grid-community";
+import unique from "lodash/uniq";
+import { TextCell } from "@/app/components/EditableGrid/Renderers/TextCell";
+import { safeParse } from "valibot";
+import { Ac3Schema } from "../Schema";
+import { AxiosError } from "axios";
+import {
+  useGetAllLeafNodes,
+  useGetAllOrganizationByTenant,
+} from "@/app/pages/Organisation-setup/api/api";
+import { differenceBy } from "lodash";
+
+import { MdOutlineCo2 } from "react-icons/md";
+import { dashboardUpdate } from "@/app/pages/recommendations/api";
+
+//
+const Table3 = ({ locationIds }) => {
+  const { currentUser, setIsloader } = useAuth();
+  const intl = useIntl();
+  const [esgYearstate, setEsgYearstate] = useState<Date>(new Date());
+  const [currentPage, setCurrentPage] = useState(1);
+  const [pageSize, setPageSize] = useState(20);
+  const [offset, setOffset] = useState(1);
+  const [existingPage, setExixstingPage] = useState(1);
+  const [allTableData, setAllTableData] = useState<any>({
+    pageNumber: 0,
+    content: [],
+  });
+  const gridRef = useRef<GridRefValue<any>>(null);
+  const [startDate, setStartDate] = useState<Date>(new Date());
+  const [endDate, setEndDate] = useState<Date>(new Date());
+  const [selectedInterval, setSelectedInterval] = useState<string>("Daily");
+  const [invalidDraftRows, setInvalidDraftRows] = useState<number[]>([]);
+  const [draftRows, setDraftRows] = useState<number[]>([]);
+  const [editedRows, setEditedRows] = useState<number[]>([]);
+  const [selectedRows, setSelectedRows] = useState<Entity[]>([]);
+  const [deletedRows, setDeletedRows] = useState<number[]>([]);
+
+  const { data: calculatorTypes } = useGetCalculatorTypes();
+
+  const calculatorType = useMemo(() => {
+    if (!calculatorTypes) {
+      return;
+    }
+
+    return calculatorTypes.find(
+      (item) => item.categoryValue === "Refrigination and AC",
+    )?.id;
+  }, [calculatorTypes]);
+
+  const {
+    isLoading,
+    data: Ac1,
+    refetch,
+  } = useQuery({
+    queryKey: [
+      "get-ac-data",
+      esgYearstate,
+      startDate,
+      endDate,
+      selectedInterval,
+      currentUser?.tenantId,
+      offset,
+
+      locationIds,
+    ],
+    queryFn: () =>
+      AcData({
+        type: "Refrigination and AC",
+        tenantId: currentUser?.tenantId,
+        period: selectedInterval,
+        startDate: dayjs(startDate).format("YYYY-MM-DD"),
+        toDate: dayjs(endDate).format("YYYY-MM-DD"),
+        esg_year: dayjs(startDate).format("YYYY"),
+        category: "Screening Method",
+        page: offset,
+
+        locationIds: locationIds,
+      }),
+  });
+
+  const [rows, setRows] = useState<any>(Ac1?.content ?? []);
+
+  useEffect(() => {
+    if (isLoading) {
+      setIsloader(true);
+    } else {
+      setIsloader(false);
+    }
+    if (isLoading || !Ac1) {
+      setRows([]);
+      return;
+    }
+    setRows(Ac1?.content ?? []);
+    // setRows(Ac2);
+  }, [isLoading, Ac1]);
+
+  const { mutateAsync: deleteRow } = useMutation({
+    mutationKey: ["delete-row"],
+    mutationFn: ({ id }: { id: number }) => deleteWasteRow(id),
+  });
+
+  const { mutateAsync } = useCreateAcDataRow3();
+  const { mutateAsync: claculateAc1, isPending } =
+    useCreateAc1DataCalculator3();
+
+  const rowClasses = useMemo(() => {
+    const classes: RowClassRules<any> = {
+      "validation-error": (params) => {
+        if (
+          draftRows.includes(params.rowIndex) &&
+          invalidDraftRows.includes(params.rowIndex)
+        ) {
+          return true;
+        }
+
+        return false;
+      },
+      "deleted-row": (params) => {
+        if (deletedRows.includes(params.rowIndex)) {
+          return true;
+        }
+        return false;
+      },
+    };
+
+    return classes;
+  }, [deletedRows, draftRows, invalidDraftRows]);
+
+  const onRowsChange: RowChange<Entity> = useCallback(
+    ({ rows, index }) => {
+      const _row = rows[index];
+      if (!_row) {
+        return;
+      }
+
+      if (!!_row.id) {
+        setEditedRows((prev) => [...prev, index]);
+        return;
+      }
+
+      if (draftRows.includes(index)) {
+        return;
+      } else {
+        setDraftRows((prev) => unique([...prev, index]));
+      }
+      setRows(rows);
+      setInvalidDraftRows([]);
+    },
+    [draftRows],
+  );
+
+  const onDeleteSingle = async (params) => {};
+
+  const onDelete = useCallback(async () => {
+    for await (const [index, row] of selectedRows.entries()) {
+      if (!!row.id) {
+        await deleteRow({ id: row.id });
+      } else {
+        setRows((rows) => {
+          const newRows = rows.filter(
+            (item1) =>
+              !selectedRows.some((item2) => item2.sourceId === item1.sourceId),
+          );
+          return newRows;
+        });
+      }
+    }
+    const idsObject = {
+      ids: selectedRows?.map((item) => item.id),
+    };
+    const idToDelete = (idsObject as any)?.ids.map((id) => ({ id }));
+    const updatedList = differenceBy(allTableData?.content, idToDelete, "id");
+    setAllTableData((prevState) => {
+      return {
+        ...prevState,
+        content: [...updatedList],
+      };
+    });
+    refetch();
+    setSelectedRows([]);
+    setDraftRows([]);
+  }, [deleteRow, refetch, selectedRows, setDraftRows]);
+
+  const onCalculate = useCallback(async () => {
+    for await (const rowIndex of draftRows) {
+      const _rowToCalculate = rows[rowIndex];
+      if (!_rowToCalculate) {
+        return;
+      }
+
+      if (
+        !_rowToCalculate.capacityOperatingUnits ||
+        _rowToCalculate.equipmentType === "Please Select" ||
+        _rowToCalculate.gas === "Please Select"
+      ) {
+        toast.error(
+          intl.formatMessage({ id: "Please fill all the required fields" }),
+        );
+
+        return;
+      }
+      if (
+        currentUser?.tenantId === null ||
+        currentUser?.tenantId === undefined
+      ) {
+        return;
+      }
+
+      const payload = {
+        ..._rowToCalculate,
+        calculatorType: "Refrigination and AC",
+        fromDate: dayjs(startDate).format("YYYY-MM-DD"),
+        toDate: dayjs(endDate).format("YYYY-MM-DD"),
+        tenantId: currentUser?.tenantId,
+        period: selectedInterval,
+        esgYear: dayjs(startDate).format("YYYY"),
+        units: "lb",
+        gas: _rowToCalculate?.gas!,
+        newUnitsCharge: _rowToCalculate?.newUnitsCharge!,
+        capacityOperatingUnits: _rowToCalculate?.capacityOperatingUnits!,
+        disposedUnitsCapacity: _rowToCalculate?.disposedUnitsCapacity!,
+        sourceId: _rowToCalculate?.sourceId!,
+        category: "Screening Method",
+      };
+
+      try {
+        const validationResult = safeParse(Ac3Schema, payload);
+        if (!validationResult.success) {
+          setInvalidDraftRows((prev) => [...prev, rowIndex]);
+          continue;
+        }
+        const result = await claculateAc1([payload]);
+        const calculatedValueCo2 = result.data[0]?.co2_Emissions;
+        const calculatedValueCh4 = result.data[0]?.ch4_Emissions;
+        const calculatedValueN2o = result.data[0]?.n2o_Emissions;
+        const calculatedValueE = result.data[0]?.co2_Equivalent;
+
+        setRows((rows) => {
+          const newRows = produce(rows, (draft) => {
+            draft[rowIndex] = {
+              ...payload,
+              co2_Emissions: calculatedValueCo2,
+              ch4_Emissions: calculatedValueCh4,
+              n2o_Emissions: calculatedValueN2o,
+              co2_Equivalent: calculatedValueE,
+            };
+          });
+
+          return newRows;
+        });
+      } catch (e) {
+        if (e instanceof AxiosError) {
+          toast.error(
+            e.response?.data?.message ??
+              `${intl.formatMessage({ id: "Server Error" })})`,
+          );
+        }
+      }
+    }
+  }, [
+    claculateAc1,
+    currentUser?.tenantId,
+    draftRows,
+    endDate,
+    esgYearstate,
+    rows,
+    selectedInterval,
+    startDate,
+  ]);
+
+  const updateDashboard = async () => {
+    try {
+      const tenantId = currentUser?.tenantId;
+      const month = new Date().toLocaleString("en-US", { month: "long" });
+      const year = new Date().getFullYear();
+      const params = {
+        tenantId: tenantId,
+        monthName: month,
+        year: year,
+      };
+      console.log(month, year);
+      const response = await dashboardUpdate(params);
+      toast.success(intl.formatMessage({ id: "Dashboard Updated" }));
+    } catch (err) {
+      toast.error(intl.formatMessage({ id: "Dashboard Update Failed" }));
+    }
+  };
+
+  const onEdit = useCallback(
+    async (rowId: number) => {
+      if (rowId === null) {
+        return;
+      }
+      const _rowToSave = rows[rowId];
+      if (
+        !_rowToSave ||
+        _rowToSave.equipmentType === "Please Select" ||
+        _rowToSave.gas === "Please Select"
+      ) {
+        toast.error(
+          intl.formatMessage({ id: "Please fill all the required fields" }),
+        );
+
+        return;
+      }
+
+      const payload: ac3 = {
+        ..._rowToSave,
+        calculatorType: calculatorType!,
+        period: selectedInterval,
+        gas: _rowToSave?.gas!,
+        newUnitsCharge: _rowToSave?.newUnitsCharge!,
+        capacityOperatingUnits: _rowToSave?.capacityOperatingUnits!,
+        disposedUnitsCapacity: _rowToSave?.disposedUnitsCapacity!,
+        sourceId: _rowToSave?.sourceId,
+      };
+
+      const calculatedData = await claculateAc1([
+        { ...payload, calculatorType: "Refrigination and AC" },
+      ]);
+
+      payload["co2_Emissions"] = calculatedData.data?.[0].co2_Emissions;
+      payload["co2_Equivalent"] = calculatedData.data?.[0].co2_Equivalent;
+      const savedData = await mutateAsync([{ ...payload }]);
+
+      setEditedRows((prev) => {
+        const _p = [...prev];
+        const _index = _p.indexOf(rowId);
+        if (_index === null) {
+          return _p;
+        }
+        _p.splice(_index);
+
+        return _p;
+      });
+
+      setRows((prev) => {
+        const _newRows = produce(prev, (draft) => {
+          draft[rowId] = savedData.data[0] as any;
+        });
+
+        return _newRows;
+      });
+    },
+    [calculatorType, claculateAc1, mutateAsync, rows, selectedInterval],
+  );
+
+  const onSave = useCallback(async () => {
+    if (invalidDraftRows.length !== 0) {
+      toast.error(intl.formatMessage({ id: "Invalid data, please resolve!" }));
+      return;
+    }
+    const arrayPayload: ac3[] = [];
+    for (const index of draftRows) {
+      const _row = rows[index];
+      if (!_row.capacityOperatingUnits || !_row.co2_Equivalent) {
+        continue;
+      }
+      const payload: ac3 = {
+        ..._row,
+        fromDate: new Date(_row?.fromDate).getTime(),
+        toDate: new Date(_row?.toDate).getTime(),
+        calculatorType: calculatorType!,
+        period: selectedInterval,
+        esgYear: Number(_row?.esgYear),
+        scopeType: "Scope 1",
+        emission_units: "KG",
+        category: "Screening Method",
+        n2o_Emission_Units: "kg",
+        ch4_Emission_Units: "kg",
+        co2_Emission_Units: "kg",
+        co2_Equivalent_Units: "metric ton",
+        co2_Equivalent: _row?.co2_Equivalent!,
+        gas: _row?.gas!,
+        newUnitsCharge: _row?.newUnitsCharge!,
+        capacityOperatingUnits: _row?.capacityOperatingUnits!,
+        disposedUnitsCapacity: _row?.disposedUnitsCapacity!,
+        sourceId: _row?.sourceId,
+        startDateNow: dayjs(startDate).format("YYYY-MM-DD"),
+        endDateNow: dayjs(endDate).format("YYYY-MM-DD"),
+      };
+      arrayPayload.push(payload);
+    }
+    if (arrayPayload.length === 0) {
+      toast("Nothing to Save!");
+      return;
+    }
+    await mutateAsync(arrayPayload);
+    toast.success(intl.formatMessage({ id: "Saved Calculated Values" }));
+    refetch();
+    setDraftRows([]);
+  }, [
+    invalidDraftRows.length,
+    mutateAsync,
+    refetch,
+    draftRows,
+    rows,
+    calculatorType,
+    selectedInterval,
+    startDate,
+    endDate,
+  ]);
+
+  const onAddRow = useCallback(() => {
+    if (draftRows.length < 100) {
+      const _row = {
+        gas: "",
+        co2_Equivalent: null,
+        equipmentType: "",
+        sourceId: "",
+        capacityOperatingUnits: 0,
+        disposedUnitsCapacity: 0,
+        newUnitsCharge: 0,
+        startDateNow: dayjs(startDate).format("YYYY-MM-DD"),
+        endDateNow: dayjs(endDate).format("YYYY-MM-DD"),
+      };
+      setRows((rows) => {
+        const newRows = produce(rows, (draft) => {
+          draft.unshift(_row as any);
+          const newRowIndex = draft.indexOf(_row as any);
+          setDraftRows((prev) => [...prev, newRowIndex]);
+          return draft;
+        });
+        return newRows;
+      });
+    } else {
+      toast.error(intl.formatMessage({ id: "Limit completed" }));
+    }
+  }, [rows, selectedRows.length]);
+  const { data: orgTenantData } = useGetAllLeafNodes(
+    currentUser?.tenantId,
+    currentUser?.userId,
+  );
+  const leafElementsData = useMemo(() => {
+    if (!orgTenantData) {
+      return [];
+    }
+
+    return orgTenantData.map((data) => ({
+      id: data.id,
+      description: data.locationName,
+    }));
+  }, [orgTenantData]);
+
+  const sampleFun = () => {
+    window.open("./sample/ac3.csv");
+  };
+
+  const sampleFunxlsx = () => {
+    const link = document.createElement("a");
+    link.href = `./sample/ac3.XLSX`;
+    link.download = "./sample/ac3.XLSX";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
+  useEffect(() => {
+    if (!Ac1?.content) {
+      return; // Return if there's no content
+    }
+
+    const data = Ac1.content;
+    const pageNum = Ac1?.pageable?.pageNumber;
+    // console.log("======>", allTableData, genericAllRowsDate);
+    if (allTableData?.content?.length === 0) {
+      setAllTableData({
+        content: data,
+        pageNumber: pageNum,
+      });
+    } else {
+      if (pageNum > allTableData?.pageNumber) {
+        setAllTableData((prev) => ({
+          pageNumber: pageNum,
+          content: [...prev.content, ...data],
+        }));
+        console.log(existingPage, currentPage, "dfdfdfdfd");
+        if (existingPage > 1) {
+          setExixstingPage(currentPage + 1);
+        }
+      }
+    }
+  }, [allTableData, Ac1]);
+  console.log(allTableData, "alltableData");
+  const callAPInewPage = (type: string) => {
+    if (type === "previous") {
+      // if (
+      //   pageSize * (currentPage - 1) === 0 &&
+      //   genericAllRowsDate?.pageable?.pageNumber > 0
+      // ) {
+      //   let page = genericAllRowsDate?.pageable?.pageNumber;
+      //   if (page === 0) {
+      //     page = 1;
+      //   }
+      //   setOffset((p) => p - 1);
+      // }
+    } else if (type === "next") {
+      if (
+        pageSize * currentPage >= Ac1?.numberOfElements &&
+        Ac1?.pageable?.pageNumber !== Ac1?.totalPages
+      ) {
+        let page = Ac1?.pageable?.pageNumber;
+        if (page === 0) {
+          page = 1;
+        }
+        setOffset((p) => p + 1);
+        setExixstingPage(currentPage);
+      }
+    }
+  };
+
+  const handlePaginationChange = useCallback(
+    (pageNumber: number, pageSize: number) => {
+      setCurrentPage(pageNumber);
+      setPageSize(pageSize);
+      console.log("Current Page:", pageNumber);
+      console.log("Page Size:", pageSize);
+    },
+    [],
+  );
+
+  return (
+    <>
+      <div className="d-flex flex-wrap justify-content-between align-items-center">
+        <div
+          className="col-3 d-flex gap-2"
+          style={{
+            backgroundColor: "",
+            borderRadius: "27px",
+            paddingLeft: "15px",
+          }}
+        >
+          <h3 className="mt-5 ">
+            {" "}
+            {intl.formatMessage({
+              id: "Refrigeration and AC",
+            })}
+          </h3>
+        </div>
+
+        <GHGHeader
+          rows={rows}
+          startDate={startDate}
+          endDate={endDate}
+          draftRows={draftRows as any}
+          onSave={onSave}
+          esgYear={esgYearstate}
+          onStartDateChange={setStartDate}
+          onEndDateChange={setEndDate}
+          onESGYearChange={setEsgYearstate}
+          handleIntervalChange={setSelectedInterval}
+          onAddNewRow={onAddRow}
+          onCalculate={onCalculate}
+          title=""
+          isPending={isPending}
+          showDelete={selectedRows.length > 0}
+          onDelete={onDelete}
+          sampleFun={sampleFun}
+          calId={13}
+          calservice={"refrigerationandaccalculator"}
+          sampleFunxlsx={sampleFunxlsx}
+          testButton={false}
+          selectedRows={selectedRows}
+          exportService={"Refrigination and AC"}
+          category={"Screening Method"}
+          updateDashboard={updateDashboard}
+        />
+      </div>
+      {isLoading ? (
+        <Loader key={"loader"} />
+      ) : (
+        <EditableGrid<
+          Entity & {
+            actions?: string;
+            total?: string;
+            co2_Equivalent?: number;
+            equipmentType?: string;
+            capacityOperatingUnits?: number;
+            disposedUnitsCapacity?: number;
+            sourceId?: string;
+            gas?: string;
+            startDateNow?: string | undefined;
+            endDateNow?: string | undefined;
+          }
+        >
+          data={
+            rows?.length > allTableData.content.length || currentPage == 1
+              ? rows
+              : allTableData.content || []
+          }
+          ref={gridRef}
+          rowClassesRules={rowClasses}
+          onPaginationChange={handlePaginationChange}
+          callAPInewPage={callAPInewPage}
+          isDisableNextButton={false}
+          pageSize={pageSize}
+          suppressPaginationPanel={true}
+          totalPage={Ac1?.totalElements}
+          existingPage={existingPage}
+          columnConfig={[
+            {
+              minWidth: 150,
+
+              checkboxSelection: true,
+              headerCheckboxSelection: rows?.length === 0 ? false : true,
+
+              headerValueGetter: () =>
+                intl.formatMessage({ id: "Source Description" }),
+              headerTooltip: intl.formatMessage({ id: "Source Description" }),
+              field: "sourceDescription",
+              cellEditor: "agSelectCellEditor",
+              cellEditorParams: () => {
+                const leafs = leafElementsData;
+                const valuesList = leafs?.map((ele) => ele.description);
+                return {
+                  highlightMatch: true,
+                  valueListMaxHeight: 200,
+                  values: ["Please Select", ...valuesList],
+                };
+              },
+              valueGetter: (params) => {
+                return params.data?.sourceDescription;
+              },
+              valueSetter: (params) => {
+                const sourceDescription = params.newValue;
+
+                if (!sourceDescription) {
+                  return false;
+                }
+
+                const sourceIdValue = leafElementsData.find(
+                  (element) => element.description === sourceDescription,
+                );
+
+                params.data.sourceDescription = sourceDescription;
+
+                params.data.sourceId = sourceIdValue?.id.toString() ?? "";
+                return true;
+              },
+            },
+            {
+              minWidth: 150,
+
+              headerValueGetter: () => intl.formatMessage({ id: "From Date" }),
+              headerTooltip: intl.formatMessage({ id: "From Date" }),
+              field: "startDateNow",
+              cellRenderer: (params) => {
+                if (params?.data?.fromDate) {
+                  return dayjs(params.data.fromDate).format("YYYY-MM-DD");
+                } else {
+                  return dayjs(startDate).format("YYYY-MM-DD");
+                }
+              },
+              editable: false,
+            },
+            {
+              minWidth: 150,
+
+              headerValueGetter: () => intl.formatMessage({ id: "To Date" }),
+              headerTooltip: intl.formatMessage({ id: "To Date" }),
+              field: "endDateNow",
+              cellRenderer: (params) => {
+                if (params?.data?.toDate) {
+                  return dayjs(params.data.toDate).format("YYYY-MM-DD");
+                } else {
+                  return dayjs(endDate).format("YYYY-MM-DD");
+                }
+              },
+              editable: false,
+            },
+            // {
+            //   minWidth: 180,
+            //   headerValueGetter: () => intl.formatMessage({ id: "Source Id" }),
+            //   headerTooltip: intl.formatMessage({ id: "Source Id" }),
+            //   field: "sourceId",
+            //   sortingOrder: [null],
+            //   // cellRenderer: TextCell,
+            //   editable: false,
+            // },
+            {
+              minWidth: 150,
+
+              headerValueGetter: () =>
+                intl.formatMessage({ id: "Type of Equipment" }),
+              headerTooltip: intl.formatMessage({ id: "Type of Equipment" }),
+              field: "equipmentType",
+              cellEditor: "agSelectCellEditor",
+              cellEditorParams: {
+                highlightMatch: true,
+                valueListMaxHeight: 200,
+                values: [
+                  "Please Select",
+                  "Domestic Refrigeration",
+                  "Stand-Alone Commercial",
+                  "Medium/Large Commercial",
+                  "Transport Refrigeration",
+                  "Industrial Refrigeration",
+                  "Chillers",
+                  "Residential/Commercial A/C",
+                  "Car A/C Units",
+                  "Light-Duty Truck A/C Units",
+                ],
+              },
+            },
+            {
+              minWidth: 140,
+
+              headerValueGetter: () => intl.formatMessage({ id: "Gas" }),
+              headerTooltip: intl.formatMessage({ id: "Gas" }),
+              headerName: "Gas",
+              field: "gas",
+              cellEditor: "agSelectCellEditor",
+              cellEditorParams: {
+                highlightMatch: true,
+                valueListMaxHeight: 200,
+                values: [
+                  "Please Select",
+                  "CO2",
+                  "HFC-23",
+                  "HFC-32",
+                  "HFC-125",
+                  "HFC-134a",
+                  "HFC-143a",
+                  "HFC-152a",
+                  "HFC-236fa",
+                  "CF4",
+                  "C2F6",
+                  "SF6",
+                  "R-401A",
+                  "R-401B",
+                  "R-401C",
+                  "R-402A",
+                  "R-402B",
+                  "R-403B",
+                  "R-404A",
+                  "R-406A",
+                  "R-407A",
+                  "R-407B",
+                  "R-407C",
+                  "R-407D",
+                  "R-407E",
+                  "R-408A",
+                  "R-409A",
+                  "R-410A",
+                  "R-410B",
+                  "R-411A",
+                  "R-411B",
+                  "R-413A",
+                  "R-414A",
+                  "R-414B",
+                  "R-417A",
+                  "R-422A",
+                  "R-422D",
+                  "R-423A",
+                  "R-424A",
+                  "R-426A",
+                  "R-428A",
+                  "R-434A",
+                  "R-500",
+                  "R-502",
+                  "R-504",
+                  "R-507",
+                  "R-508A",
+                  "R-508B",
+                ],
+              },
+            },
+            {
+              minWidth: 170,
+
+              headerValueGetter: () =>
+                intl.formatMessage({ id: "New Units Charge" }),
+              headerTooltip: intl.formatMessage({
+                id: "New Units Charge (Kg)",
+              }),
+              headerName: "newUnitsCharge (Kg)",
+              field: "newUnitsCharge",
+              // cellRenderer: TextCell,
+            },
+            {
+              minWidth: 170,
+
+              headerName: "Capacity",
+              headerValueGetter: () => intl.formatMessage({ id: "Capacity" }),
+              headerTooltip: intl.formatMessage({ id: "Capacity" }),
+              children: [
+                {
+                  minWidth: 170,
+
+                  headerValueGetter: () =>
+                    intl.formatMessage({ id: "Operating Units (kg)" }),
+                  headerTooltip: intl.formatMessage({
+                    id: "Operating Units (kg)",
+                  }),
+                  field: "capacityOperatingUnits",
+                  // cellRenderer: TextCell,
+                },
+                {
+                  minWidth: 170,
+
+                  headerValueGetter: () =>
+                    intl.formatMessage({ id: "Disposed Units(kg)" }),
+                  headerTooltip: intl.formatMessage({
+                    id: "Disposed Units (kg)",
+                  }),
+                  field: "disposedUnitsCapacity",
+                  // cellRenderer: TextCell,
+                },
+              ],
+            },
+            {
+              minWidth: 170,
+
+              headerName: "CO2 Equivalent",
+              field: "co2_Equivalent",
+              headerValueGetter: () =>
+                intl.formatMessage({ id: "CO2 Equivalent (Mt)" }),
+              headerTooltip: intl.formatMessage({
+                id: "CO2 Equivalent (Mt)",
+              }),
+              editable: false,
+            },
+            {
+              minWidth: 130,
+
+              headerTooltip: intl.formatMessage({ id: "ACTIONS" }),
+              headerValueGetter: () => intl.formatMessage({ id: "ACTIONS" }),
+              field: "actions",
+              cellRenderer: (params: CustomCellRendererProps) => (
+                <EditGridActions
+                  params={params}
+                  onEdit={onEdit}
+                  onDelete={onDelete}
+                  editedRows={editedRows}
+                  onDeleteSingle={onDeleteSingle}
+                />
+              ),
+              editable: false,
+            },
+          ]}
+          selectionMode="multiple"
+          className="mt-2"
+          singleClickEdit={true}
+          onRowsChange={onRowsChange}
+          onSelectionChange={(event) => {
+            setSelectedRows(event.api.getSelectedRows());
+          }}
+        />
+      )}
+    </>
+  );
+};
+
+export default Table3;

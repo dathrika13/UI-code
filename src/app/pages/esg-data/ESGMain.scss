@@ -1,0 +1,37 @@
+.tab-button {
+  transition:
+    border-bottom 0.3s ease-in-out,
+    color 0.3s ease-in-out;
+}
+.accordion-item {
+  border: 0px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 7px;
+}
+
+.accordion-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ccc;
+}
+
+.accordion-header button {
+  color: #333;
+  font-weight: bold;
+}
+
+.accordion-body {
+  background-color: #fff;
+  color: #555;
+}
+
+.accordion-button:hover {
+  background-color: rgb(209, 204, 204);
+  border: 0px rgb(177, 177, 177) dashed;
+
+}
+
+.accordion-button {
+  border: 1px rgb(177, 177, 177) dashed;
+  border-bottom: none;
+  background-color: white;
+}

@@ -1,0 +1,506 @@
+.toaster-wrapper>div {
+  display: none !important;
+}
+
+.toaster-wrapper>div:nth-child(-n + 3) {
+  display: flex !important;
+}
+
+.am5exporting {
+  display: none !important;
+}
+
+.am5exporting {
+  display: none !important;
+}
+
+.am5exporting {
+  display: none !important;
+}
+
+/* Table-grid CSS */
+
+.validation-error {
+  border-color: rgb(214, 85, 85) !important;
+}
+
+.deleted-row {
+  background-color: red !important;
+}
+
+.highlight-overlay {
+  background-color: green;
+  /* color elements as green */
+  opacity: 0.4;
+  pointer-events: none;
+  /* no pointer events, allows clicking through onto the element */
+}
+
+.comments-overlay {
+  background: #52b415;
+  font-size: 12px;
+
+  color: white;
+  display: none;
+  padding: 5px;
+}
+
+.selected .comments-overlay,
+.comments-overlay.with-comments {
+  display: block;
+}
+
+.comments-overlay .edit {
+  margin: 2px 0 0 0;
+  padding-top: 2px;
+}
+
+.comments-overlay .edit textarea {
+  border: none;
+  margin: 0;
+}
+
+.comments-overlay .icon-comment:hover {
+  color: #eee;
+}
+
+.comments-overlay .comment {
+  border-top-color: white;
+}
+
+.comments-overlay .icon-comment {
+  margin-right: 2px;
+}
+
+.comments-overlay .icon-delete {
+  color: white;
+  float: right;
+}
+
+/** fonts **/
+
+@font-face {
+  font-family: "bpmn-js-comments";
+  src: url("font/bpmn-js-comments.eot?23532594");
+  src:
+    url("font/bpmn-js-comments.eot?23532594#iefix") format("embedded-opentype"),
+    url("font/bpmn-js-comments.woff?23532594") format("woff"),
+    url("font/bpmn-js-comments.ttf?23532594") format("truetype"),
+    url("font/bpmn-js-comments.svg?23532594#bpmn-js-comments") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: "bpmn-js-comments";
+  font-style: normal;
+  font-weight: normal;
+  /* speak: none; */
+
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  text-align: center;
+
+  font-variant: normal;
+  text-transform: none;
+
+  line-height: 1em;
+}
+
+.icon-comment:before {
+  content: "💬";
+}
+
+.icon-delete:before {
+  content: "❌";
+}
+
+.comments-overlay.expanded {
+  z-index: 10000 !important;
+}
+
+.editAndDeleteButtonForGeneric:hover {
+  background-color: rgb(217, 218, 219);
+  border-radius: 100px;
+  padding: 1px 10px;
+}
+
+.editAndDeleteButtonForGeneric {
+  padding: 1px 10px;
+
+  border-radius: 100px;
+}
+
+.colo {
+  color: #3f97ff;
+}
+
+.fs-2 {
+  font-size: 1.2rem !important;
+  margin-bottom: 4px;
+}
+
+.fs-1 {
+  font-size: 1.5rem !important;
+  margin-bottom: 4px;
+}
+
+.text-success-for-mac {
+  color: #28a745 !important;
+}
+
+.yearStyle {
+  width: 122%;
+  padding: 0.6rem;
+
+}
+
+.fs-2 {
+  font-size: 1.2rem !important;
+  margin-bottom: 4px;
+
+}
+
+.fs-1 {
+  font-size: 1.5rem !important;
+  margin-bottom: 4px;
+
+}
+
+.table-responsive {
+  min-height: 350px;
+  /* Adjust as needed */
+  /* position: relative; */
+}
+
+/* .vertical-timeline-element-date{
+  text-align: start !important;
+} */
+
+@media only screen and (min-width: 1170px) {
+  .vertical-timeline.vertical-timeline--two-columns:before {
+    left: 20% !important;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-icon {
+    left: 20% !important;
+  }
+
+  .vertical-timeline--two-columns .vertical-timeline-element-content {
+    width: 72% !important;
+  }
+
+  .date-container {
+    position: relative !important;
+  }
+
+  .date-element {
+    position: absolute !important;
+    top: -60px;
+    left: -200px;
+    opacity: 0.8;
+    border: 1px solid rgba(172, 172, 172, 0.748);
+    padding: 5px;
+    border-radius: 3px;
+  }
+}
+
+@media only screen and (max-width: 1170px) {
+  .date-container {
+    position: relative !important;
+  }
+
+  .date-element {
+    position: absolute !important;
+    top: -40px;
+    left: 0px;
+  }
+}
+
+.text-hover {
+  color: #908f8f;
+  padding: "1px";
+  font-size: 1rem;
+}
+
+.text-hover:hover {
+  color: #504f4f;
+  /* Change to any color */
+}
+
+.app-toolbar {
+  padding-top: 10px !important;
+  padding-bottom: 5px !important;
+}
+
+#kt_app_content_container {
+  padding-inline: 10px !important;
+  padding-right: 5px !important;
+}
+
+#kt_app_header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  /* Ensures it stays above other elements */
+  transition: none;
+  /* Prevents animation conflicts */
+}
+
+.hover-bg:hover {
+  background-color: #294da6;
+  /* Bootstrap primary color */
+  color: rgb(246, 240, 240);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.typechart {
+  color: #58595d;
+  font-weight: normal;
+  display: block;
+  padding-block-start: 0px;
+  padding-block-end: 1px;
+  min-block-size: 1.2em;
+  padding-inline: 2px;
+  white-space: nowrap;
+}
+
+.app-sidebar {
+  margin-top: 74px !important;
+}
+
+/* @media (min-width: 992px) {
+  [data-kt-app-sidebar-minimize=on] {
+      --bs-app-sidebar-width: 75px;
+      --bs-app-sidebar-gap-start: -75px !important;
+      --bs-app-sidebar-gap-end: 0px;
+      --bs-app-sidebar-gap-top: 0px;
+      --bs-app-sidebar-gap-bottom: 0px;
+  }
+} */
+
+@media screen and ((min-width: 992px)) {
+  .app-sidebar-menu {
+    margin-top: -80px;
+  }
+}
+
+/* App.css */
+
+/* Custom Question and Answer Card */
+.custom-qa-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* .custom-qa-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+} */
+
+/* Alternating Background Colors */
+.custom-qa-card.custom-even {
+  background-color: #ffffff;
+  /* White background for even cards */
+}
+
+.custom-qa-card.custom-odd {
+  background-color: #f1f3f5;
+  /* Light gray background for odd cards */
+}
+
+/* Custom Question Styling */
+.custom-question {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Custom Answer Styling */
+.custom-answer {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .custom-question {
+    font-size: 1.1rem;
+  }
+
+  .custom-answer {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* In your CSS file */
+.hover-effect {
+  transition: color 0.3s ease;
+  text-decoration: underline;
+  /* Optional underline */
+  cursor: pointer;
+  /* Changes cursor to pointer */
+}
+
+/* Alternatively, pure CSS hover (if no state needed) */
+.fs-5.fw-bold:hover {
+  color: #0d6efd !important;
+  /* Bootstrap primary color */
+  text-decoration: underline;
+}
+
+.table-header {
+  font-size: 12px;
+  /* Default size */
+}
+
+#chartdiv>* {
+  width:180px ;
+  /* min-height: 100%; */
+}
+
+
+@media (max-width: 1100px) {
+  .table-header {
+    font-size: 8px;
+  }
+
+
+}
+
+.react-datepicker-popper {
+  left: 25px !important;
+}
+
+/* Main container */
+.react-datepicker {
+  font-family: 'Inter', sans-serif !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 10px !important;
+  background-color: #ffffff !important;
+  width: 240px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+
+}
+
+/* Header */
+.react-datepicker-year-header {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  color: #334155 !important;
+  padding: 10px 12px !important;
+  background-color: #f1f5f9 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  border-radius: 10px 10px 0 0 !important;
+  text-align: center !important;
+}
+
+/* Month grid */
+.react-datepicker__month {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Month cells */
+.react-datepicker__month-text {
+  font-size: 13px !important;
+  font-weight: 450 !important;
+  color: #475569 !important;
+  padding: 2px 0 !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: 0.2s !important;
+  border: none !important;
+}
+
+/* Hover effect */
+.react-datepicker__month-text:hover {
+  background-color: #f1f5f9 !important;
+  color: #1d4ed8 !important;
+  border-radius: 6px !important;
+}
+
+/* Selected month */
+.react-datepicker__month-text--selected,
+.react-datepicker__month-text--keyboard-selected {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  border-radius: 6px !important;
+}
+
+/* Today indicator */
+/* .react-datepicker__month-text--today {
+  position: relative !important;
+  font-weight: 600 !important;
+  color: #0ea5e9 !important;
+} */
+
+/* .react-datepicker__month-text--today::after {
+  content: '' !important;
+  position: absolute !important;
+  right: 6px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 6px !important;
+  height: 6px !important;
+  background-color: #10b981 !important;
+  border-radius: 50% !important;
+} */
+
+/* Navigation arrows */
+.react-datepicker__navigation {
+  top: 10px !important;
+  width: 28px !important;
+  height: 18px !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 4px !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.react-datepicker__navigation:hover {
+  background-color: #e0f2fe !important;
+}
+
+/* Responsive */
+@media (max-width: 340px) {
+  .react-datepicker {
+    width: 260px !important;
+  }
+
+  .react-datepicker__month-text {
+    font-size: 12px !important;
+  }
+}
+
+.app-sidebar .menu .menu-item .menu-link .menu-icon, [data-kt-app-layout=light-sidebar] .app-sidebar .menu .menu-item .menu-link .menu-icon .svg-icon, [data-kt-app-layout=light-sidebar] .app-sidebar .menu .menu-item .menu-link .menu-icon i {
+  color:#7C849A ;
+}
+
+.scrolltop {
+  background-color: #3AAA3E;
+  opacity: 1 !important ;
+
+}
+.scrolltop:hover {
+  background-color: #40d145;
+  opacity: 1 !important ;
+  
+
+}
+.hoverNameSuppliers :hover {
+  text-decoration: underline;
+  color: #007bff;
+}
